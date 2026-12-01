@@ -2112,7 +2112,7 @@
           <div>
             <div class="h-title" style="font-size:17px;color:var(--primary);">Đồng bộ tiến trình (Server PHP)</div>
             <div style="font-size:12.5px;color:var(--on-surface-muted);margin-top:2px;">
-              Lưu trữ &amp; khôi phục XP, câu đã thuộc, lịch sử thi và mục tiêu học tập qua API PHP (`server-php/api.php`).
+              Lưu trữ &amp; khôi phục XP, câu đã thuộc, lịch sử thi và mục tiêu học tập qua API PHP (<span class="mono">server-php/api.php</span>).
             </div>
           </div>
 
