@@ -1,0 +1,1402 @@
+[
+  {
+    "id": 1,
+    "topic": 2,
+    "question": "Điền cụm từ thích hợp để hoàn chỉnh định nghĩa vật chất của V.I.Lênin: “Vật chất là một…(1)… dùng để chỉ…(2)… được đem lại cho con người trong cảm giác, được cảm giác của chúng ta chép lại, chụp lại, phản ánh và tồn tại không lệ thuộc vào cảm giác”?",
+    "options": [
+      "1- Phạm trù triết học, 2- Một vật thể.",
+      "1- Phạm trù triết học, 2- Thực tại khách quan.",
+      "1- Vật thể, 2- Hoạt động.",
+      "1- Phạm trù triết học, 2- Các sự vật."
+    ],
+    "correctIndex": 1,
+    "hint": "V.I.Lênin định nghĩa vật chất thông qua phạm trù rộng lớn nhất là 'thực tại khách quan'.",
+    "explanation": "Trong tác phẩm 'Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán', V.I.Lênin khẳng định: Vật chất là một phạm trù triết học dùng để chỉ thực tại khách quan được đem lại cho con người trong cảm giác, tồn tại không lệ thuộc vào cảm giác."
+  },
+  {
+    "id": 2,
+    "topic": 3,
+    "question": "Yếu tố nào thể hiện rõ nhất trình độ phát triển của lực lượng sản xuất?",
+    "options": [
+      "Sự phát triển của đối tượng lao động.",
+      "Sự phát triển của giới tự nhiên.",
+      "Sự phát triển của trình độ người lao động và công cụ lao động.",
+      "Sự phát triển của phương tiện lao động."
+    ],
+    "correctIndex": 2,
+    "hint": "Gắn với cả chủ thể sáng tạo và thước đo kỹ thuật trực tiếp.",
+    "explanation": "Trình độ của lực lượng sản xuất biểu hiện rõ nhất qua trình độ tri thức, kỹ năng của người lao động (nhân tố hàng đầu) cùng trình độ của công cụ lao động (yếu tố động nhất, thước đo chinh phục tự nhiên)."
+  },
+  {
+    "id": 3,
+    "topic": 3,
+    "question": "Điểm mới nổi bật trong Văn kiện Đại hội XIV của Đảng về Nhà nước pháp quyền XHCN Việt Nam là gì?",
+    "options": [
+      "Nâng cao năng lực quản trị quốc gia và kiến tạo phát triển.",
+      "Xóa bỏ nguyên tắc Đảng lãnh đạo Nhà nước.",
+      "Chuyển toàn bộ chức năng quản lý sang các tổ chức phi chính phủ.",
+      "Thực hiện phân chia tam quyền phân lập theo kiểu phương Tây."
+    ],
+    "correctIndex": 0,
+    "hint": "Hướng đến bộ máy tinh gọn, hiệu lực, phục vụ phát triển.",
+    "explanation": "Văn kiện Đại hội XIV nhấn mạnh hoàn thiện Nhà nước pháp quyền XHCN Việt Nam theo hướng nâng cao năng lực quản trị quốc gia hiện đại, hiệu quả và kiến tạo phát triển."
+  },
+  {
+    "id": 4,
+    "topic": 2,
+    "question": "Theo quan điểm của chủ nghĩa duy vật biện chứng, nhận thức cảm tính có đặc điểm gì?",
+    "options": [
+      "Phản ánh được bản chất của sự vật, hiện tượng.",
+      "Là giai đoạn cao nhất của quá trình nhận thức.",
+      "Là sự phản ánh gián tiếp sự vật, hiện tượng.",
+      "Là sự phản ánh trực tiếp khách thể thông qua các giác quan."
+    ],
+    "correctIndex": 3,
+    "hint": "Gồm cảm giác, tri giác, biểu tượng.",
+    "explanation": "Nhận thức cảm tính (trực quan sinh động) là giai đoạn đầu của quá trình nhận thức, phản ánh trực tiếp các thuộc tính bề ngoài của sự vật thông qua các giác quan."
+  },
+  {
+    "id": 5,
+    "topic": 1,
+    "question": "Hình thức đầu tiên của chủ nghĩa duy vật trong lịch sử triết học là hình thức nào?",
+    "options": [
+      "Chủ nghĩa duy tâm khách quan.",
+      "Chủ nghĩa duy vật chất phác thời cổ đại.",
+      "Chủ nghĩa duy vật biện chứng.",
+      "Chủ nghĩa duy vật siêu hình thế kỷ XVII – XVIII."
+    ],
+    "correctIndex": 1,
+    "hint": "Xuất hiện ở Hy Lạp, Ấn Độ, Trung Quốc cổ đại.",
+    "explanation": "Chủ nghĩa duy vật phát triển qua 3 hình thức cơ bản: Chủ nghĩa duy vật chất phác (cổ đại) -> Chủ nghĩa duy vật siêu hình (TK XVII-XVIII) -> Chủ nghĩa duy vật biện chứng (do Mác và Ăngghen sáng lập)."
+  },
+  {
+    "id": 6,
+    "topic": 3,
+    "question": "Trong các kiểu nhà nước, nhà nước nào khác về bản chất so với các nhà nước trước đó?",
+    "options": [
+      "Nhà nước tư sản.",
+      "Nhà nước phong kiến.",
+      "Nhà nước xã hội chủ nghĩa.",
+      "Nhà nước chủ nô."
+    ],
+    "correctIndex": 2,
+    "hint": "Nhà nước của đại đa số nhân dân lao động, không còn là công cụ bóc lột của thiểu số.",
+    "explanation": "Các nhà nước chủ nô, phong kiến, tư sản đều là bộ máy thống trị của giai cấp bóc lột thiểu số. Nhà nước xã hội chủ nghĩa mang bản chất của giai cấp công nhân, phục vụ đại đa số nhân dân lao động và tiến tới tự tiêu vong."
+  },
+  {
+    "id": 7,
+    "topic": 2,
+    "question": "Theo quan điểm của triết học Mác - Lênin, bản chất được hiểu là gì?",
+    "options": [
+      "Chỉ những biểu hiện của các mặt, mối liên hệ tất nhiên tương đối ổn định ở bên ngoài.",
+      "Chỉ phương thức tồn tại, biểu hiện và phát triển của sự vật, hiện tượng.",
+      "Chỉ những yếu tố không có tính ổn định và biến đổi rất nhanh của sự vật, hiện tượng.",
+      "Là phạm trù triết học dùng để chỉ tổng thể các mối liên hệ khách quan, tất nhiên, tương đối ổn định bên trong, quy định sự vận động, phát triển của đối tượng."
+    ],
+    "correctIndex": 3,
+    "hint": "Phân biệt với 'hiện tượng' là cái biểu hiện ra bên ngoài.",
+    "explanation": "Bản chất là tổng hợp tất cả những mặt, những mối liên hệ khách quan, tất nhiên, tương đối ổn định ở bên trong, quy định sự vận động và phát triển của sự vật, hiện tượng."
+  },
+  {
+    "id": 8,
+    "topic": 2,
+    "question": "Đâu là quan điểm của chủ nghĩa duy vật biện chứng về đấu tranh giữa các mặt đối lập?",
+    "options": [
+      "Đấu tranh giữa các mặt đối lập là tạm thời.",
+      "Đấu tranh giữa các mặt đối lập vừa tạm thời và tương đối.",
+      "Đấu tranh giữa các mặt đối lập là tuyệt đối.",
+      "Đấu tranh giữa các mặt đối lập là tương đối."
+    ],
+    "correctIndex": 2,
+    "hint": "Thống nhất là tương đối, còn đấu tranh gắn liền với vận động không ngừng.",
+    "explanation": "Trong quy luật mâu thuẫn, sự thống nhất giữa các mặt đối lập là tạm thời, tương đối; còn sự đấu tranh giữa các mặt đối lập là tuyệt đối, tạo ra động lực phát triển không ngừng."
+  },
+  {
+    "id": 9,
+    "topic": 3,
+    "question": "Sự bùng nổ của mạng xã hội khiến một bộ phận cá nhân có xu hướng chìm đắm trong thế giới ảo, thờ ơ với cộng đồng. Nguy cơ lớn nhất của hiện tượng này là gì?",
+    "options": [
+      "Giúp cá nhân đạt được sự tự do tuyệt đối không bị ràng buộc bởi bất kỳ chuẩn mực đạo đức nào.",
+      "Làm mai một tính phong phú của \"tổng hòa các quan hệ xã hội\", khiến con người đánh mất bản chất thực sự của mình, trở nên cô lập và tha hóa trước các giá trị cộng đồng.",
+      "Làm suy giảm đáng kể các biểu hiện sinh học bẩm sinh của con người từ khi sinh ra.",
+      "Làm tăng tuyệt đối vai trò của ý chí chủ quan độc lập hoàn toàn với môi trường bên ngoài."
+    ],
+    "correctIndex": 1,
+    "hint": "Liên hệ luận điểm của C.Mác về bản chất con người.",
+    "explanation": "Bản chất con người là tổng hòa các quan hệ xã hội hiện thực. Việc tách rời cộng đồng thực để chìm đắm vào thế giới ảo làm nghèo nàn quan hệ xã hội thực, dẫn đến cô lập và tha hóa."
+  },
+  {
+    "id": 10,
+    "topic": 2,
+    "question": "Câu tục ngữ “Tích tiểu thành đại” thuộc về nội dung của quy luật nào?",
+    "options": [
+      "Quy luật chuyển hoá từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại.",
+      "Quy luật phủ định của phủ định.",
+      "Không thuộc về quy luật nào.",
+      "Quy luật thống nhất và đấu tranh của các mặt đối lập."
+    ],
+    "correctIndex": 0,
+    "hint": "Tích lũy cái nhỏ (lượng) tạo ra cái lớn (chất).",
+    "explanation": "Câu tục ngữ phản ánh quá trình tích lũy dần về lượng (tích tiểu) đến một giới hạn nhất định sẽ dẫn đến sự thay đổi căn bản về chất (thành đại)."
+  },
+  {
+    "id": 11,
+    "topic": 3,
+    "question": "Nguyên nhân trực tiếp của sự ra đời giai cấp trong xã hội là gì?",
+    "options": [
+      "Do sự phát triển của công cụ lao động.",
+      "Do sự xuất hiện chế độ tư hữu về tư liệu sản xuất.",
+      "Do sự chênh lệch giữa giàu và nghèo.",
+      "Do sự phát triển của quan hệ sản xuất."
+    ],
+    "correctIndex": 1,
+    "hint": "Phân biệt nguyên nhân sâu xa (LLSX) và nguyên nhân trực tiếp.",
+    "explanation": "Nguyên nhân sâu xa là sự phát triển của lực lượng sản xuất làm xuất hiện sản phẩm dư thừa; còn nguyên nhân trực tiếp dẫn đến sự ra đời giai cấp là sự xuất hiện chế độ tư hữu về tư liệu sản xuất."
+  },
+  {
+    "id": 12,
+    "topic": 1,
+    "question": "Trường phái triết học nào thừa nhận sự tồn tại của một thực thể tinh thần khách quan có trước và độc lập với con người?",
+    "options": [
+      "Chủ nghĩa duy tâm chủ quan.",
+      "Chủ nghĩa duy vật biện chứng.",
+      "Chủ nghĩa duy tâm khách quan.",
+      "Chủ nghĩa duy vật siêu hình."
+    ],
+    "correctIndex": 2,
+    "hint": "Ví dụ như 'Ý niệm' của Platon hay 'Ý niệm tuyệt đối' của Hêghen.",
+    "explanation": "Chủ nghĩa duy tâm khách quan thừa nhận tính thứ nhất thuộc về một thực thể tinh thần khách quan (ý niệm, tinh thần thế giới...) tồn tại độc lập với ý thức cá nhân con người."
+  },
+  {
+    "id": 13,
+    "topic": 2,
+    "question": "Khẳng định khuynh hướng phát triển của sự vật theo đường xoáy ốc thuộc về nội dung chính của quy luật nào?",
+    "options": [
+      "Quy luật mâu thuẫn.",
+      "Quy luật chuyển hoá từ những sự thay đổi về lượng dẫn đến những sự thay đổi về chất và ngược lại.",
+      "Quy luật phủ định của phủ định.",
+      "Quy luật thống nhất và đấu tranh của các mặt đối lập."
+    ],
+    "correctIndex": 2,
+    "hint": "Chỉ ra khuynh hướng đi lên nhưng có tính chu kỳ, lặp lại cái cũ trên cơ sở cao hơn.",
+    "explanation": "Quy luật phủ định của phủ định chỉ ra khuynh hướng phát triển theo đường xoáy ốc: dường như quay lại điểm xuất phát nhưng ở trình độ cao hơn."
+  },
+  {
+    "id": 14,
+    "topic": 3,
+    "question": "C.Mác viết: “Cái cối xay quay bằng tay đưa lại xã hội có lãnh chúa phong kiến, cái cối xay chạy bằng máy hơi nước đưa lại xã hội tư bản công nghiệp” nhằm để chỉ luận điểm nào?",
+    "options": [
+      "Lực lượng sản xuất và quan hệ sản xuất luôn phù hợp với nhau.",
+      "Vai trò quyết định của lực lượng sản xuất đối với quan hệ sản xuất.",
+      "Lực lượng sản xuất và quan hệ sản xuất tồn tại độc lập với nhau.",
+      "Vai trò quyết định của quan hệ sản xuất đối với lực lượng sản xuất."
+    ],
+    "correctIndex": 1,
+    "hint": "Công cụ lao động (thuộc LLSX) thay đổi làm chế độ xã hội (QHSX) thay đổi theo.",
+    "explanation": "Câu nói nổi tiếng của C.Mác minh họa sự thay đổi của công cụ sản xuất (lực lượng sản xuất) quyết định sự biến đổi của quan hệ sản xuất và hình thái kinh tế - xã hội tương ứng."
+  },
+  {
+    "id": 15,
+    "topic": 2,
+    "question": "Theo quan niệm của chủ nghĩa duy vật biện chứng, trong kết cấu của ý thức yếu tố nào là cơ bản và cốt lõi nhất?",
+    "options": [
+      "Niềm tin, ý chí.",
+      "Ý chí và tư tưởng.",
+      "Tình cảm.",
+      "Tri thức."
+    ],
+    "correctIndex": 3,
+    "hint": "Không có yếu tố này thì ý thức chỉ là cái vỏ trống rỗng.",
+    "explanation": "Trong kết cấu theo chiều ngang của ý thức (tri thức, tình cảm, niềm tin, ý chí...), tri thức là phương thức tồn tại của ý thức, là yếu tố cơ bản và cốt lõi nhất."
+  },
+  {
+    "id": 16,
+    "topic": 3,
+    "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam, mâu thuẫn giữa thực trạng trình độ phát triển kinh tế còn thấp với mục tiêu xây dựng đất nước hiện đại thuộc loại mâu thuẫn nào?",
+    "options": [
+      "Mâu thuẫn đối kháng.",
+      "Mâu thuẫn không cơ bản.",
+      "Mâu thuẫn cơ bản.",
+      "Mâu thuẫn bên ngoài."
+    ],
+    "correctIndex": 2,
+    "hint": "Quy định bản chất và suốt quá trình phát triển trong thời kỳ quá độ.",
+    "explanation": "Đây là mâu thuẫn cơ bản tồn tại xuyên suốt thời kỳ quá độ lên CNXH, gắn với yêu cầu phát triển lực lượng sản xuất để đạt mục tiêu dân giàu, nước mạnh, hiện đại."
+  },
+  {
+    "id": 17,
+    "topic": 2,
+    "question": "Theo quan điểm duy vật biện chứng, cái chung là gì?",
+    "options": [
+      "Chỉ một sự vật, hiện tượng nhất định.",
+      "Dùng để chỉ một mặt, một thuộc tính không có ở bất kỳ sự vật, hiện tượng nào.",
+      "Dùng để chỉ những mặt, những thuộc tính không những có ở một sự vật, hiện tượng nào đó, mà còn lặp lại trong nhiều sự vật, hiện tượng khác.",
+      "Dùng để chỉ các mặt, các thuộc tính chỉ có ở một sự vật, hiện tượng."
+    ],
+    "correctIndex": 2,
+    "hint": "Đặc điểm lặp lại ở nhiều cái riêng.",
+    "explanation": "Cái chung là phạm trù triết học dùng để chỉ những mặt, những thuộc tính không những có ở một sự vật, hiện tượng nào đó, mà còn lặp lại trong nhiều sự vật, hiện tượng khác."
+  },
+  {
+    "id": 18,
+    "topic": 3,
+    "question": "Bản chất của Nhà nước pháp quyền XHCN Việt Nam được khẳng định là gì?",
+    "options": [
+      "Mang bản chất của giai cấp công nhân, tính nhân dân rộng rãi và tính dân tộc sâu sắc.",
+      "Mang bản chất của liên minh giai cấp nông dân, đội ngũ trí thức và đội ngũ doanh nhân.",
+      "Mang bản chất trung lập, đứng trên mọi giai cấp và tầng lớp trong xã hội.",
+      "Mang bản chất của đội ngũ doanh nhân và các thành phần kinh tế tư nhân trong xã hội."
+    ],
+    "correctIndex": 0,
+    "hint": "Kết hợp 3 thuộc tính: giai cấp công nhân, nhân dân, dân tộc.",
+    "explanation": "Nhà nước pháp quyền XHCN Việt Nam mang bản chất giai cấp công nhân, đồng thời có tính nhân dân rộng rãi và tính dân tộc sâu sắc."
+  },
+  {
+    "id": 19,
+    "topic": 2,
+    "question": "Theo quan điểm của chủ nghĩa duy vật biện chứng, đâu là hoạt động cơ bản và quan trọng nhất của thực tiễn?",
+    "options": [
+      "Hoạt động thực nghiệm khoa học.",
+      "Hoạt động giao tiếp cộng đồng.",
+      "Hoạt động sản xuất vật chất.",
+      "Hoạt động chính trị - xã hội."
+    ],
+    "correctIndex": 2,
+    "hint": "Tạo ra của cải nuôi sống xã hội và làm nền tảng cho mọi hoạt động khác.",
+    "explanation": "Thực tiễn gồm 3 hình thức cơ bản (sản xuất vật chất, chính trị - xã hội, thực nghiệm khoa học), trong đó hoạt động sản xuất vật chất là cơ bản và quyết định nhất."
+  },
+  {
+    "id": 20,
+    "topic": 1,
+    "question": "Triết học ra đời vào khoảng thời gian nào trong lịch sử nhân loại?",
+    "options": [
+      "Thế kỷ VIII – VI sau Công nguyên.",
+      "Những năm 40 của thế kỷ XIX.",
+      "Thế kỷ III sau Công nguyên.",
+      "Thế kỷ VIII – VI trước Công nguyên."
+    ],
+    "correctIndex": 3,
+    "hint": "Ra đời đồng thời ở cả phương Đông và phương Tây thời cổ đại.",
+    "explanation": "Triết học ra đời vào khoảng thế kỷ VIII đến thế kỷ VI trước Công nguyên tại các trung tâm văn minh lớn: Ấn Độ, Trung Quốc và Hy Lạp – La Mã cổ đại."
+  },
+  {
+    "id": 21,
+    "topic": 3,
+    "question": "Chọn đáp án đúng nhất để điền từ còn thiếu vào chỗ trống: “Nhà nước Việt Nam đặt dưới quyền lãnh đạo của Đảng Cộng sản theo nguyên tắc Đảng lãnh đạo, Nhà nước quản lý, …”",
+    "options": [
+      "Tầng lớp trí thức làm chủ.",
+      "Nhân dân làm chủ.",
+      "Giai cấp nông dân làm chủ.",
+      "Giai cấp công nhân làm chủ."
+    ],
+    "correctIndex": 1,
+    "hint": "Cơ chế vận hành hệ thống chính trị ở Việt Nam.",
+    "explanation": "Cơ chế vận hành tổng quát của hệ thống chính trị Việt Nam là: Đảng lãnh đạo, Nhà nước quản lý, Nhân dân làm chủ."
+  },
+  {
+    "id": 22,
+    "topic": 2,
+    "question": "Quy luật nào là hạt nhân của phép biện chứng duy vật?",
+    "options": [
+      "Quy luật phủ định của phủ định.",
+      "Quy luật thống nhất và đấu tranh của các mặt đối lập.",
+      "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và quy luật phủ định của phủ định.",
+      "Quy luật chuyển hoá từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại."
+    ],
+    "correctIndex": 1,
+    "hint": "Còn gọi là quy luật mâu thuẫn, chỉ ra nguồn gốc động lực phát triển.",
+    "explanation": "V.I.Lênin khẳng định: Quy luật thống nhất và đấu tranh của các mặt đối lập (quy luật mâu thuẫn) là hạt nhân của phép biện chứng vì nó vạch ra nguồn gốc, động lực bên trong của mọi sự vận động và phát triển."
+  },
+  {
+    "id": 23,
+    "topic": 3,
+    "question": "Trong bối cảnh nền kinh tế số và trí tuệ nhân tạo (AI) phát triển mạnh mẽ hiện nay. Yếu tố tiên quyết nào trong quan hệ sản xuất đòi hỏi phải được đổi mới và hoàn thiện trước tiên ở Việt Nam?",
+    "options": [
+      "Tỷ trọng đóng góp của khu vực kinh tế nông nghiệp truyền thống trong GDP.",
+      "Quy mô lao động phổ thông và số lượng các khu công nghiệp truyền thống.",
+      "Việc duy trì hoàn toàn hình thức sở hữu nhà nước đối với mọi ngành nghề sản xuất.",
+      "Chế độ sở hữu, cơ chế quản lý và hệ thống phân phối thu nhập dựa trên năng suất số."
+    ],
+    "correctIndex": 3,
+    "hint": "Ba mặt của quan hệ sản xuất gắn với dữ liệu và công nghệ số.",
+    "explanation": "Quan hệ sản xuất gồm sở hữu, tổ chức quản lý và phân phối. Để phù hợp với LLSX số và AI, cần đổi mới cả 3 mặt này gắn với tài sản số, quản trị số và phân phối theo năng suất số."
+  },
+  {
+    "id": 24,
+    "topic": 2,
+    "question": "Trường phái triết học nào cho rằng vận động của vật chất là tuyệt đối, đứng im là tương đối, tạm thời?",
+    "options": [
+      "Chủ nghĩa duy vật siêu hình.",
+      "Chủ nghĩa duy vật biện chứng.",
+      "Chủ nghĩa duy tâm.",
+      "Chủ nghĩa duy vật thời cổ đại."
+    ],
+    "correctIndex": 1,
+    "hint": "Phép biện chứng gắn với quan điểm về vật chất vận động không ngừng.",
+    "explanation": "Chủ nghĩa duy vật biện chứng khẳng định vận động là phương thức tồn tại của vật chất nên mang tính tuyệt đối, vĩnh viễn; đứng im chỉ là trạng thái vận động trong cân bằng ổn định tương đối, tạm thời."
+  },
+  {
+    "id": 25,
+    "topic": 3,
+    "question": "Đâu là nguyên nhân sâu xa của sự xuất hiện giai cấp trong xã hội?",
+    "options": [
+      "Do sự thay đổi của quan hệ sản xuất trong xã hội.",
+      "Do sự xuất hiện chế độ công hữu về tư liệu sản xuất.",
+      "Do sự phát triển của lực lượng sản xuất.",
+      "Do sự phát triển của cơ sở hạ tầng."
+    ],
+    "correctIndex": 2,
+    "hint": "Làm năng suất tăng và tạo ra sản phẩm thặng dư.",
+    "explanation": "Sự phát triển của lực lượng sản xuất làm tăng năng suất lao động, tạo ra của cải dư thừa tương đối, tạo khả năng chiếm đoạt lao động của người khác — đó là nguyên nhân sâu xa của sự phân hóa giai cấp."
+  },
+  {
+    "id": 26,
+    "topic": 2,
+    "question": "Trong quá trình nghiên cứu khoa học, một nhóm nghiên cứu chỉ căn cứ vào một số hiện tượng quan sát được ban đầu để kết luận về bản chất của toàn bộ sự vật, không tiếp tục kiểm chứng bằng các dữ liệu và mối liên hệ khác. Nhóm nghiên cứu đã mắc hạn chế chủ yếu nào về phương pháp tư duy?",
+    "options": [
+      "Đã vận dụng đầy đủ phương pháp biện chứng duy vật.",
+      "Đã xem xét sự vật trong tính chỉnh thể và hệ thống.",
+      "Chưa xem xét sự vật một cách toàn diện và trong quá trình vận động, phát triển.",
+      "Đã kết hợp chặt chẽ giữa nhận thức cảm tính và nhận thức lý tính."
+    ],
+    "correctIndex": 2,
+    "hint": "Trái với nguyên tắc toàn diện và phát triển.",
+    "explanation": "Việc vội vàng kết luận dựa trên vài hiện tượng rời rạc ban đầu là biểu hiện của cái nhìn phiến diện, tĩnh tại, thiếu kiểm chứng trong các mối liên hệ và quá trình vận động."
+  },
+  {
+    "id": 27,
+    "topic": 3,
+    "question": "Quan điểm nào là biểu hiện của thái độ duy vật tầm thường khi xem xét mối quan hệ giữa kinh tế và tư tưởng?",
+    "options": [
+      "Phát huy nhân tố con người trong quá trình phát triển sản xuất.",
+      "Tuyệt đối hóa vai trò kinh tế, coi tư tưởng chỉ là hệ quả thụ động.",
+      "Thừa nhận vai trò định hướng của hệ tư tưởng khoa học tiến bộ.",
+      "Coi kinh tế quyết định nhưng tư tưởng có tính độc lập tương đối."
+    ],
+    "correctIndex": 1,
+    "hint": "Phủ nhận tính độc lập tương đối và tác động trở lại của ý thức/chính trị.",
+    "explanation": "Chủ nghĩa duy vật tầm thường (duy vật kinh tế) tuyệt đối hóa nhân tố kinh tế một cách máy móc, phủ nhận tính độc lập tương đối và khả năng tác động trở lại của tư tưởng, chính trị."
+  },
+  {
+    "id": 28,
+    "topic": 2,
+    "question": "Theo quan điểm của chủ nghĩa duy vật biện chứng, nguồn gốc nào là trực tiếp và quan trọng nhất quyết định sự ra đời và phát triển của ý thức?",
+    "options": [
+      "Bộ não người và hoạt động của nó.",
+      "Sự tác động của tự nhiên vào bộ óc con người và giới tự nhiên.",
+      "Lao động, thực tiễn xã hội.",
+      "Sự tác động của tự nhiên vào bộ óc con người."
+    ],
+    "correctIndex": 2,
+    "hint": "Thuộc nguồn gốc xã hội của ý thức.",
+    "explanation": "Nguồn gốc tự nhiên là điều kiện cần, còn nguồn gốc xã hội (trực tiếp và quyết định nhất là lao động, thực tiễn xã hội cùng ngôn ngữ) quyết định sự ra đời và phát triển của ý thức."
+  },
+  {
+    "id": 29,
+    "topic": 3,
+    "question": "Hình thái ý thức xã hội nào phản ánh hiện thực một cách chân thực và chính xác nhất?",
+    "options": [
+      "Ý thức nghệ thuật.",
+      "Ý thức thẩm mỹ.",
+      "Ý thức tôn giáo.",
+      "Ý thức khoa học."
+    ],
+    "correctIndex": 3,
+    "hint": "Phản ánh bằng hệ thống khái niệm, quy luật được kiểm chứng thực nghiệm.",
+    "explanation": "Ý thức khoa học khái quát bản chất, quy luật khách quan của tự nhiên, xã hội và tư duy bằng phương pháp khoa học nên phản ánh hiện thực chân thực và chính xác nhất."
+  },
+  {
+    "id": 30,
+    "topic": 3,
+    "question": "Cơ sở hạ tầng và kiến trúc thượng tầng đại diện cho hai phương diện cơ bản nào của đời sống xã hội?",
+    "options": [
+      "Phương diện văn hóa và phương diện khoa học kỹ thuật.",
+      "Phương diện khoa học kỹ thuật và phương diện văn hóa.",
+      "Phương diện kinh tế và phương diện chính trị - xã hội.",
+      "Phương diện kinh tế và phương diện khoa học kỹ thuật."
+    ],
+    "correctIndex": 2,
+    "hint": "CSHT là cơ cấu kinh tế, KTTT là quan điểm và thiết chế chính trị - pháp quyền - tinh thần.",
+    "explanation": "Cơ sở hạ tầng là toàn bộ những quan hệ sản xuất hợp thành cơ cấu kinh tế; kiến trúc thượng tầng là toàn bộ quan điểm tư tưởng và thiết chế chính trị - xã hội tương ứng."
+  },
+  {
+    "id": 31,
+    "topic": 1,
+    "question": "Điểm khác biệt cơ bản giữa phương pháp siêu hình và phương pháp biện chứng là gì?",
+    "options": [
+      "Phương pháp biện chứng chỉ xem xét các yếu tố bên ngoài của sự vật.",
+      "Cả hai phương pháp đều phủ nhận sự vận động và phát triển của sự vật.",
+      "Phương pháp siêu hình xem xét sự vật trong trạng thái vận động, còn phương pháp biện chứng xem xét sự vật trong trạng thái đứng im.",
+      "Phương pháp siêu hình xem xét sự vật trong trạng thái cô lập, tĩnh tại; phương pháp biện chứng xem xét sự vật trong các mối liên hệ và sự vận động, phát triển."
+    ],
+    "correctIndex": 3,
+    "hint": "Cô lập, tĩnh tại đối lập với liên hệ, vận động, phát triển.",
+    "explanation": "Phương pháp siêu hình nhìn nhận sự vật một cách cô lập, tách rời, bất biến; còn phương pháp biện chứng đặt sự vật trong mối liên hệ phổ biến và sự vận động, phát triển không ngừng."
+  },
+  {
+    "id": 32,
+    "topic": 3,
+    "question": "Khả năng “vượt trước” của ý thức xã hội so với tồn tại xã hội bắt nguồn từ nguyên nhân khoa học nào?",
+    "options": [
+      "Nhờ sự can thiệp trực tiếp của ý niệm tuyệt đối thần thánh.",
+      "Nhờ sự tưởng tượng hoang đường tách rời đời sống thực tế.",
+      "Nắm bắt được các mối liên hệ khách quan và quy luật vận động.",
+      "Nhờ linh cảm huyền bí của các nhà chiêm tinh học cổ."
+    ],
+    "correctIndex": 2,
+    "hint": "Tư tưởng khoa học tiên tiến dự báo được tương lai nhờ hiểu quy luật.",
+    "explanation": "Những tư tưởng khoa học tiên tiến có thể vượt trước tồn tại xã hội vì chúng phản ánh đúng những mối liên hệ bản chất, tất yếu và quy luật vận động khách quan của xã hội."
+  },
+  {
+    "id": 33,
+    "topic": 3,
+    "question": "Bước nhảy tạo sự biến đổi về chất xảy ra trong xã hội thường được gọi là gì?",
+    "options": [
+      "Tiến hoá xã hội.",
+      "Đảo chính.",
+      "Cách mạng xã hội.",
+      "Cải cách xã hội."
+    ],
+    "correctIndex": 2,
+    "hint": "Thay thế hình thái kinh tế - xã hội cũ bằng hình thái mới tiến bộ hơn.",
+    "explanation": "Theo nghĩa rộng, cách mạng xã hội là sự thay đổi căn bản về chất toàn bộ các lĩnh vực của đời sống xã hội, đưa xã hội từ hình thái kinh tế - xã hội lỗi thời lên hình thái cao hơn."
+  },
+  {
+    "id": 34,
+    "topic": 3,
+    "question": "Lịch sử loài người đã, đang và sẽ trải qua các hình thái kinh tế - xã hội nào?",
+    "options": [
+      "Nguyên thủy, phong kiến, chiếm hữu nô lệ, tư bản chủ nghĩa, cộng sản chủ nghĩa.",
+      "Cộng sản nguyên thủy, chiếm hữu nô lệ, phong kiến, tư bản chủ nghĩa, cộng sản chủ nghĩa.",
+      "Chiếm hữu nô lệ, phong kiến, tư bản chủ nghĩa, cộng sản chủ nghĩa.",
+      "Cộng sản nguyên thủy, phong kiến, chiếm hữu nô lệ, cộng sản chủ nghĩa, tư bản chủ nghĩa."
+    ],
+    "correctIndex": 1,
+    "hint": "5 hình thái tuần tự theo lịch sử.",
+    "explanation": "Theo học thuyết hình thái kinh tế - xã hội, lịch sử nhân loại trải qua 5 hình thái: Cộng sản nguyên thủy -> Chiếm hữu nô lệ -> Phong kiến -> Tư bản chủ nghĩa -> Cộng sản chủ nghĩa."
+  },
+  {
+    "id": 35,
+    "topic": 1,
+    "question": "Ba tiền đề khoa học tự nhiên quan trọng cho sự ra đời của triết học Mác là những thành tựu nào?",
+    "options": [
+      "Định luật bảo toàn và chuyển hóa năng lượng, thuyết nguyên tử, cơ học cổ điển.",
+      "Thuyết tiến hóa, thuyết nguyên tử, học thuyết lượng tử.",
+      "Học thuyết tế bào, thuyết tiến hóa, định luật bảo toàn và chuyển hóa năng lượng.",
+      "Học thuyết tế bào, thuyết nguyên tử, thuyết tương đối."
+    ],
+    "correctIndex": 2,
+    "hint": "Ba phát minh vĩ đại của khoa học tự nhiên thế kỷ XIX.",
+    "explanation": "Ba tiền đề KHTN nửa đầu thế kỷ XIX chứng minh tính thống nhất vật chất và phát triển biện chứng của tự nhiên gồm: Học thuyết tế bào, Thuyết tiến hóa (Darwin) và Định luật bảo toàn & chuyển hóa năng lượng."
+  },
+  {
+    "id": 36,
+    "topic": 3,
+    "question": "Khi nào quan hệ sản xuất trở thành “xiềng xích” kìm hãm sự phát triển của lực lượng sản xuất?",
+    "options": [
+      "Khi quan hệ sản xuất lỗi thời, lạc hậu hoặc tiên tiến vượt trước quá xa so với trình độ phát triển của lực lượng sản xuất.",
+      "Khi quan hệ sản xuất được xây dựng trên nền tảng của lực lượng sản xuất.",
+      "Khi quan hệ sản xuất phản ánh đúng lực lượng sản xuất.",
+      "Khi quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất."
+    ],
+    "correctIndex": 0,
+    "hint": "Không phù hợp theo cả hai chiều: lạc hậu hơn hoặc 'đi trước' giả tạo.",
+    "explanation": "Sự không phù hợp xảy ra khi QHSX lạc hậu hơn hoặc bị áp đặt 'tiên tiến' vượt quá xa trình độ thực tế của LLSX; khi đó QHSX trở thành xiềng xích kìm hãm LLSX."
+  },
+  {
+    "id": 37,
+    "topic": 2,
+    "question": "Theo quan điểm của chủ nghĩa duy vật biện chứng, nhận định nào sau đây là ĐÚNG?",
+    "options": [
+      "Nguồn gốc của sự phát triển nằm ở bên ngoài của sự vật.",
+      "Ý muốn chủ quan của con người quy định sự phát triển của sự vật.",
+      "Nguồn gốc của sự phát triển nằm ngay trong bản thân sự vật.",
+      "Tinh thần khách quan là yếu tố quan trọng nhất quy định sự phát triển của sự vật."
+    ],
+    "correctIndex": 2,
+    "hint": "Do sự đấu tranh giữa các mặt đối lập nội tại.",
+    "explanation": "Phép biện chứng duy vật khẳng định phát triển là sự tự thân vận động; nguồn gốc của sự phát triển là giải quyết mâu thuẫn bên trong bản thân sự vật."
+  },
+  {
+    "id": 38,
+    "topic": 3,
+    "question": "Hiện nay, \"trọng nam khinh nữ\", \"tâm lý làng xã, gia trưởng\"… vẫn còn tồn tại dai dẳng trong một bộ phận người dân. Hiện tượng này minh chứng rõ nét nhất cho khía cạnh nào của ý thức xã hội?",
+    "options": [
+      "Tính lạc hậu của ý thức xã hội so với tồn tại xã hội.",
+      "Vai trò quyết định tuyệt đối của ý thức xã hội đối với tồn tại xã hội.",
+      "Tính vượt trước của ý thức xã hội so với tồn tại xã hội.",
+      "Sự biến đổi đồng pha và tức thời giữa kinh tế và tư tưởng."
+    ],
+    "correctIndex": 0,
+    "hint": "Tập quán cũ tồn tại dai dẳng ngay cả khi điều kiện kinh tế - xã hội đã đổi mới.",
+    "explanation": "Ý thức xã hội thường biến đổi chậm hơn tồn tại xã hội, do sức mạnh của thói quen, tập quán, truyền thống và sự bảo thủ trong tâm lý xã hội."
+  },
+  {
+    "id": 39,
+    "topic": 2,
+    "question": "Nguồn gốc xã hội của ý thức gồm những yếu tố nào?",
+    "options": [
+      "Thế giới khách quan.",
+      "Bộ óc con người.",
+      "Lao động và ngôn ngữ.",
+      "Sự tác động của thế giới bên ngoài vào bộ óc con người."
+    ],
+    "correctIndex": 2,
+    "hint": "Hai yếu tố gắn liền với quá trình hình thành xã hội loài người.",
+    "explanation": "Ý thức có 2 nguồn gốc: tự nhiên (bộ óc người và thế giới khách quan) và xã hội (lao động và ngôn ngữ)."
+  },
+  {
+    "id": 40,
+    "topic": 3,
+    "question": "Trong các yếu tố cấu thành quan hệ sản xuất, yếu tố nào giữ vai trò quyết định nhất?",
+    "options": [
+      "Quan hệ về tổ chức và quản lý sản xuất.",
+      "Quan hệ về phân phối sản phẩm lao động.",
+      "Quan hệ về phân công lao động xã hội.",
+      "Quan hệ về sở hữu đối với tư liệu sản xuất."
+    ],
+    "correctIndex": 3,
+    "hint": "Ai nắm tư liệu sản xuất sẽ chi phối cách tổ chức và phân phối.",
+    "explanation": "Quan hệ sở hữu đối với tư liệu sản xuất giữ vai trò quyết định vì nó quy định địa vị của các tập đoàn người trong sản xuất, từ đó chi phối quan hệ quản lý và phân phối."
+  },
+  {
+    "id": 41,
+    "topic": 2,
+    "question": "Lựa chọn những cụm từ dưới đây để điền vào chỗ trống: “Thực tiễn là toàn bộ hoạt động vật chất – cảm tính, có ... của con người nhằm cải tạo tự nhiên và xã hội phục vụ nhân loại tiến bộ”?",
+    "options": [
+      "Nguồn gốc, mang tính lịch sử - xã hội.",
+      "Động lực.",
+      "Tính lịch sử - xã hội.",
+      "Cơ sở."
+    ],
+    "correctIndex": 2,
+    "hint": "Định nghĩa chuẩn về phạm trù thực tiễn trong giáo trình.",
+    "explanation": "Thực tiễn là toàn bộ những hoạt động vật chất - cảm tính, có tính lịch sử - xã hội của con người nhằm cải tạo tự nhiên và xã hội phục vụ nhân loại tiến bộ."
+  },
+  {
+    "id": 42,
+    "topic": 1,
+    "question": "Một người cho rằng con người có khả năng nhận thức được thế giới khách quan và phản ánh ngày càng đúng đắn bản chất của sự vật. Quan điểm này phù hợp với học thuyết nào?",
+    "options": [
+      "Thuyết nhị nguyên.",
+      "Bất khả tri luận.",
+      "Chủ nghĩa duy tâm chủ quan.",
+      "Khả tri luận."
+    ],
+    "correctIndex": 3,
+    "hint": "Mặt thứ hai của vấn đề cơ bản triết học: 'Khả tri' nghĩa là có thể biết.",
+    "explanation": "Khả tri luận (thuyết có thể biết) khẳng định con người về nguyên tắc có thể hiểu được bản chất của sự vật, hiện tượng trong thế giới khách quan."
+  },
+  {
+    "id": 43,
+    "topic": 3,
+    "question": "Đâu KHÔNG phải là giải pháp đúng đắn trong việc phát huy vai trò của nhân tố con người ở Việt Nam hiện nay?",
+    "options": [
+      "Kết hợp giữa lợi ích vật chất và lợi ích tinh thần.",
+      "Phải đề cao chủ nghĩa cá nhân.",
+      "Con người được đặt ở vị trí trung tâm của sự phát triển kinh tế và xã hội.",
+      "Chú trọng tuyên truyền giáo dục, động viên kịp thời các hiện tượng tích cực của con người trong xã hội."
+    ],
+    "correctIndex": 1,
+    "hint": "Phát huy lợi ích cá nhân chính đáng khác với đề cao chủ nghĩa cá nhân ích kỷ.",
+    "explanation": "Phát huy nhân tố con người đòi hỏi kết hợp hài hòa lợi ích cá nhân và xã hội, chống chủ nghĩa cá nhân ích kỷ gây tổn hại đến lợi ích cộng đồng."
+  },
+  {
+    "id": 44,
+    "topic": 2,
+    "question": "Theo quan điểm của chủ nghĩa duy vật biện chứng, suy lý (suy luận) trong nhận thức lý tính có đặc điểm cơ bản nào sau đây?",
+    "options": [
+      "Là hình thức liên kết các phán đoán để rút ra tri thức mới.",
+      "Đưa lại cho con người những thông tin trực tiếp, đơn giản nhất về một thuộc tính riêng lẻ.",
+      "Phản ánh trực tiếp sự vật.",
+      "Là hình thức đầu tiên của quá trình nhận thức."
+    ],
+    "correctIndex": 0,
+    "hint": "Khái niệm -> Phán đoán -> Suy lý.",
+    "explanation": "Nhận thức lý tính gồm 3 hình thức: Khái niệm, Phán đoán và Suy lý. Suy lý là hình thức liên kết các phán đoán đã biết để rút ra phán đoán (tri thức) mới."
+  },
+  {
+    "id": 45,
+    "topic": 3,
+    "question": "Quan hệ nào có vai trò quyết định trực tiếp đến quy mô, tốc độ, hiệu quả của nền sản xuất?",
+    "options": [
+      "Quan hệ về tổ chức quản lý sản xuất và quan hệ về phân phối sản phẩm.",
+      "Quan hệ sở hữu về tư liệu sản xuất.",
+      "Quan hệ về phân phối sản phẩm.",
+      "Quan hệ về tổ chức quản lý sản xuất."
+    ],
+    "correctIndex": 3,
+    "hint": "Cách thức điều hành, phối hợp các nguồn lực trong sản xuất.",
+    "explanation": "Quan hệ tổ chức và quản lý sản xuất tác động trực tiếp đến cách phối hợp lao động, nguồn lực, từ đó quyết định trực tiếp quy mô, tốc độ và hiệu quả của nền sản xuất."
+  },
+  {
+    "id": 46,
+    "topic": 1,
+    "question": "Vì sao quan niệm về vật chất của chủ nghĩa duy vật cổ đại có ý nghĩa tích cực trong lịch sử triết học?",
+    "options": [
+      "Vì đã xây dựng hoàn chỉnh quan niệm duy vật biện chứng.",
+      "Vì đã chứng minh ý thức là nguồn gốc của thế giới.",
+      "Vì góp phần chống lại quan điểm duy tâm, tôn giáo và thúc đẩy tư tưởng khoa học về thế giới.",
+      "Vì đã giải thích đầy đủ mọi dạng tồn tại của vật chất."
+    ],
+    "correctIndex": 2,
+    "hint": "Tìm nguyên nhân thế giới từ chính giới tự nhiên chứ không phải thần linh.",
+    "explanation": "Dù còn trực quan, chất phác, chủ nghĩa duy vật cổ đại đã giải thích thế giới bằng chính bản thân thế giới vật chất, chống lại thần học và duy tâm, mở đường cho khoa học."
+  },
+  {
+    "id": 47,
+    "topic": 3,
+    "question": "Hai nhiệm vụ chiến lược của giai cấp vô sản trong cuộc đấu tranh giai cấp ở thời kỳ quá độ lên chủ nghĩa xã hội là gì?",
+    "options": [
+      "Trấn áp tuyệt đối sự phản kháng của các giai cấp bóc lột cũ và duy trì nền kinh tế kế hoạch hóa tập trung.",
+      "Bảo vệ vững chắc thành quả cách mạng đã giành được và cải tạo xã hội cũ, xây dựng thành công xã hội mới trên tất cả các lĩnh vực.",
+      "Giành chính quyền về tay nhân dân lao động và xóa bỏ hoàn toàn chế độ tư hữu tư bản chủ nghĩa.",
+      "Phát triển lực lượng sản xuất hiện đại và xóa bỏ ngay lập tức mọi sự khác biệt giữa các giai cấp, tầng lớp."
+    ],
+    "correctIndex": 1,
+    "hint": "Vừa bảo vệ thành quả cách mạng vừa xây dựng xã hội mới toàn diện.",
+    "explanation": "Trong thời kỳ quá độ, giai cấp vô sản thực hiện 2 nhiệm vụ chiến lược: bảo vệ vững chắc thành quả cách mạng và cải tạo xã hội cũ, xây dựng thành công xã hội mới trên mọi lĩnh vực."
+  },
+  {
+    "id": 48,
+    "topic": 3,
+    "question": "Luận điểm của C.Mác: “Trong tính hiện thực của nó, bản chất con người là tổng hòa các quan hệ xã hội”, có ý nghĩa gì?",
+    "options": [
+      "Nhấn mạnh mặt tự nhiên của con người.",
+      "Nhấn mạnh bản chất con người mang tính chất chung chung, trừu tượng.",
+      "Nhấn mạnh bản chất xã hội của con người.",
+      "Bác bỏ hoàn toàn mặt tự nhiên của con người."
+    ],
+    "correctIndex": 2,
+    "hint": "Khắc phục quan điểm trừu tượng phi lịch sử của Phơbách.",
+    "explanation": "Không phủ nhận mặt sinh học, nhưng luận điểm của C.Mác nhấn mạnh phương diện quyết định tạo nên bản chất riêng của con người là các quan hệ xã hội hiện thực."
+  },
+  {
+    "id": 49,
+    "topic": 3,
+    "question": "Theo chủ nghĩa duy vật lịch sử, quan điểm nào SAI?",
+    "options": [
+      "Tồn tại xã hội có mối liên hệ biện chứng với ý thức xã hội.",
+      "Ý thức xã hội hoàn toàn thụ động trước tồn tại xã hội.",
+      "Tồn tại xã hội quyết định xu hướng vận động, phát triển của ý thức xã hội.",
+      "Ý thức xã hội có tính độc lập tương đối so với tồn tại xã hội."
+    ],
+    "correctIndex": 1,
+    "hint": "Ý thức xã hội có tính năng động và tác động trở lại.",
+    "explanation": "Ý thức xã hội không hoàn toàn thụ động; nó có tính độc lập tương đối và tác động trở lại mạnh mẽ đối với tồn tại xã hội."
+  },
+  {
+    "id": 50,
+    "topic": 2,
+    "question": "Đâu là quan điểm của chủ nghĩa duy vật biện chứng về phản ánh?",
+    "options": [
+      "Phản ánh chỉ là ý thức con người tưởng tượng ra.",
+      "Phản ánh của thế giới vô cơ mang tính sáng tạo.",
+      "Phản ánh là thuộc tính của mọi dạng vật chất, là cái vốn có của mọi dạng vật chất.",
+      "Phản ánh không phải là cái vốn có của thế giới vật chất."
+    ],
+    "correctIndex": 2,
+    "hint": "Từ phản ánh vật lý-hóa học ở vô cơ đến phản ánh ý thức ở con người.",
+    "explanation": "V.I.Lênin chỉ rõ phản ánh là thuộc tính phổ biến của mọi dạng vật chất, phát triển từ hình thức thấp (vô cơ, sinh học) đến hình thức cao nhất là ý thức."
+  },
+  {
+    "id": 51,
+    "topic": 3,
+    "question": "Bản chất và mục đích tối thượng của cuộc đấu tranh giai cấp trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam hiện nay là gì?",
+    "options": [
+      "Duy trì vĩnh viễn cấu trúc giai cấp thống trị và bị trị như một động lực tự nhiên không thể thay đổi.",
+      "Làm sâu sắc thêm các mâu thuẫn đối kháng để đẩy nhanh quá trình phân hóa giàu nghèo.",
+      "Triệt tiêu hoàn toàn mọi sự khác biệt về năng lực và thu nhập cá nhân trong xã hội.",
+      "Giải quyết các mâu thuẫn xã hội dưới hình thức không đối kháng, nhằm từng bước xóa bỏ áp bức bóc lột, xây dựng thành công xã hội công bằng, dân chủ, văn minh."
+    ],
+    "correctIndex": 3,
+    "hint": "Đấu tranh với nội dung và hình thức mới: xây dựng CNXH, chống tiêu cực, thực hiện công bằng xã hội.",
+    "explanation": "Đấu tranh giai cấp ở Việt Nam hiện nay diễn ra trong điều kiện mới, chủ yếu giải quyết mâu thuẫn không đối kháng nhằm xóa bỏ nghèo nàn, lạc hậu, áp bức bóc lột và xây dựng xã hội công bằng, dân chủ, văn minh."
+  },
+  {
+    "id": 52,
+    "topic": 2,
+    "question": "Theo quan điểm chủ nghĩa duy vật biện chứng, nhận định nào sau đây là ĐÚNG về mối quan hệ giữa cái chung và cái riêng?",
+    "options": [
+      "Cái riêng tồn tại khách quan không bao hàm cái chung.",
+      "Cái chung tồn tại khách quan, bên ngoài cái riêng.",
+      "Không có cái chung thuần túy, tồn tại bên ngoài cái riêng.",
+      "Cái chung là cái toàn bộ, còn cái riêng là một bộ phận của cái chung."
+    ],
+    "correctIndex": 2,
+    "hint": "Cái chung chỉ tồn tại trong cái riêng, thông qua cái riêng để biểu hiện.",
+    "explanation": "Cái chung không tồn tại độc lập bên ngoài cái riêng mà chỉ tồn tại trong những cái riêng và biểu hiện sự tồn tại của mình thông qua các cái riêng."
+  },
+  {
+    "id": 53,
+    "topic": 3,
+    "question": "Trong kiến trúc thượng tầng của xã hội có giai cấp, yếu tố nào là cơ bản nhất, tác động trực tiếp và mạnh mẽ nhất tới cơ sở hạ tầng?",
+    "options": [
+      "Văn hóa.",
+      "Nhà nước.",
+      "Tôn giáo và văn hóa.",
+      "Tôn giáo."
+    ],
+    "correctIndex": 1,
+    "hint": "Thiết chế nắm quyền lực chính trị, pháp luật và bộ máy cưỡng chế.",
+    "explanation": "Trong kiến trúc thượng tầng của xã hội có giai cấp, Nhà nước là bộ phận có quyền lực mạnh nhất, đại diện cho giai cấp thống trị và tác động trực tiếp, mạnh mẽ nhất đến cơ sở hạ tầng."
+  },
+  {
+    "id": 54,
+    "topic": 1,
+    "question": "Đâu KHÔNG phải là quan điểm của chủ nghĩa duy vật trước Mác về phạm trù vật chất?",
+    "options": [
+      "Vật chất gắn liền với vận động.",
+      "Vật chất là phạm trù triết học dùng để chỉ thực tại khách quan.",
+      "Khẳng định khởi nguyên của thế giới là vật chất.",
+      "Vật chất tồn tại dưới dạng những vật thể cụ thể."
+    ],
+    "correctIndex": 1,
+    "hint": "Định nghĩa vật chất là 'thực tại khách quan' do V.I.Lênin đưa ra sau này.",
+    "explanation": "Chủ nghĩa duy vật trước Mác thường đồng nhất vật chất với các vật thể cụ thể hoặc thuộc tính cụ thể; định nghĩa 'thực tại khách quan' là bước ngoặt của chủ nghĩa duy vật biện chứng (V.I.Lênin)."
+  },
+  {
+    "id": 55,
+    "topic": 2,
+    "question": "Quan điểm khi nghiên cứu triết học: “Chỉ cần nghiên cứu riêng từng bộ phận của một hệ thống là có thể hiểu đầy đủ bản chất và hoạt động của toàn bộ hệ thống đó”. Theo phương pháp biện chứng, cần phản biện nhận định này như thế nào?",
+    "options": [
+      "Không đồng ý vì chỉ cần nghiên cứu tổng thể, không cần nghiên cứu các bộ phận.",
+      "Đồng ý vì các bộ phận luôn tồn tại độc lập.",
+      "Không đồng ý, vì cần nghiên cứu cả các bộ phận, mối liên hệ và sự tác động qua lại giữa chúng trong chỉnh thể.",
+      "Đồng ý hoàn toàn vì tổng thể chỉ là phép cộng các bộ phận riêng lẻ."
+    ],
+    "correctIndex": 2,
+    "hint": "Vận dụng nguyên lý về mối liên hệ phổ biến và quan điểm toàn diện.",
+    "explanation": "Chỉnh thể không phải là phép cộng cơ học các bộ phận; muốn hiểu bản chất hệ thống phải nghiên cứu cả bộ phận lẫn mối liên hệ tương tác giữa chúng trong chỉnh thể."
+  },
+  {
+    "id": 56,
+    "topic": 3,
+    "question": "Hình thái kinh tế - xã hội bao gồm những yếu tố nào?",
+    "options": [
+      "Lực lượng sản xuất và kiến trúc thượng tầng.",
+      "Cơ sở hạ tầng và kiến trúc thượng tầng.",
+      "Lực lượng sản xuất, quan hệ sản xuất, kiến trúc thượng tầng.",
+      "Lực lượng sản xuất và quan hệ sản xuất."
+    ],
+    "correctIndex": 2,
+    "hint": "Ba bộ phận hợp thành cấu trúc cơ bản của một hình thái KT-XH.",
+    "explanation": "Một hình thái kinh tế - xã hội được cấu thành từ 3 yếu tố cơ bản: Lực lượng sản xuất (nền tảng vật chất), Quan hệ sản xuất (cơ sở hạ tầng) và Kiến trúc thượng tầng."
+  },
+  {
+    "id": 57,
+    "topic": 2,
+    "question": "Theo quan điểm của chủ nghĩa duy vật biện chứng, phạm trù chất của sự vật được định nghĩa là?",
+    "options": [
+      "Chất của sự vật là thuộc tính không cơ bản của sự vật.",
+      "Chất của sự vật không tồn tại khách quan.",
+      "Chất của sự vật do cảm giác của con người quyết định.",
+      "Chất của sự vật chỉ tính quy định khách quan vốn có của sự vật, là tổng hợp các thuộc tính của sự vật nói lên đặc trưng của sự vật."
+    ],
+    "correctIndex": 3,
+    "hint": "Làm cho sự vật là nó chứ không phải cái khác.",
+    "explanation": "Chất là phạm trù triết học dùng để chỉ tính quy định khách quan vốn có của sự vật, hiện tượng; là sự thống nhất hữu cơ các thuộc tính làm cho sự vật là nó chứ không phải cái khác."
+  },
+  {
+    "id": 58,
+    "topic": 1,
+    "question": "Khi nghiên cứu nguồn gốc lý luận ra đời Triết học Mác có ý kiến cho rằng: Triết học Mác chỉ kế thừa triết học cổ điển Đức, không có mối liên hệ với kinh tế chính trị cổ điển Anh và chủ nghĩa xã hội không tưởng Pháp. Đánh giá nào dưới đây là phù hợp nhất?",
+    "options": [
+      "Đúng, vì các học thuyết kinh tế và xã hội không liên quan đến triết học.",
+      "Sai, vì triết học Mác kế thừa có chọn lọc những thành tựu của cả triết học cổ điển Đức, kinh tế chính trị cổ điển Anh và chủ nghĩa xã hội không tưởng Pháp.",
+      "Sai, vì triết học Mác chỉ kế thừa chủ nghĩa xã hội không tưởng Pháp.",
+      "Đúng, vì triết học Mác chỉ có nguồn gốc từ triết học cổ điển Đức."
+    ],
+    "correctIndex": 1,
+    "hint": "Ba nguồn gốc lý luận trực tiếp của chủ nghĩa Mác.",
+    "explanation": "Triết học Mác ra đời trên cơ sở kế thừa có phê phán cả ba nguồn gốc lý luận: Triết học cổ điển Đức, Kinh tế chính trị học cổ điển Anh và Chủ nghĩa xã hội không tưởng Pháp."
+  },
+  {
+    "id": 59,
+    "topic": 2,
+    "question": "Trong thực tiễn đời sống xã hội, việc không dám thực hiện bước nhảy cần thiết khi tích lũy đủ về lượng đã đạt đến giới hạn điểm nút là biểu hiện của khuynh hướng nào?",
+    "options": [
+      "Tả khuynh.",
+      "Phiến diện.",
+      "Phát triển.",
+      "Hữu khuynh."
+    ],
+    "correctIndex": 3,
+    "hint": "Bảo thủ, trì trệ, không dám thay đổi khi điều kiện đã chín muồi.",
+    "explanation": "Chưa tích lũy đủ lượng đã nôn nóng thực hiện bước nhảy là 'tả khuynh'; còn khi lượng đã tích lũy đủ đến điểm nút mà bảo thủ, không dám thực hiện bước nhảy là 'hữu khuynh'."
+  },
+  {
+    "id": 60,
+    "topic": 3,
+    "question": "Thứ tự phát triển của các hình thức cộng đồng người trong lịch sử là gì?",
+    "options": [
+      "Thị tộc - Bộ tộc - Bộ lạc - Dân tộc.",
+      "Bộ lạc - Thị tộc - Bộ tộc - Dân tộc.",
+      "Thị tộc - Bộ lạc - Bộ tộc - Dân tộc.",
+      "Bộ lạc - Bộ tộc - Thị tộc - Dân tộc."
+    ],
+    "correctIndex": 2,
+    "hint": "Từ huyết thống sơ khai đến hình thức cao nhất là Dân tộc.",
+    "explanation": "Các hình thức cộng đồng người trong lịch sử phát triển theo trình tự: Thị tộc -> Bộ lạc -> Bộ tộc -> Dân tộc."
+  },
+  {
+    "id": 61,
+    "topic": 1,
+    "question": "Đâu là sự thống nhất cơ bản tạo nên đặc điểm của triết học Mác – Lênin?",
+    "options": [
+      "Thế giới quan duy vật và phương pháp luận siêu hình.",
+      "Thế giới quan duy tâm và phương pháp luận biện chứng.",
+      "Thế giới quan duy tâm và phương pháp luận siêu hình.",
+      "Thế giới quan duy vật và phương pháp luận biện chứng."
+    ],
+    "correctIndex": 3,
+    "hint": "Kết hợp hữu cơ giữa chủ nghĩa duy vật và phép biện chứng.",
+    "explanation": "C.Mác và Ph.Ăngghen đã khắc phục sự tách rời trước đó để thống nhất chặt chẽ thế giới quan duy vật với phương pháp luận biện chứng."
+  },
+  {
+    "id": 62,
+    "topic": 2,
+    "question": "Lựa chọn những cụm từ sau để điền vào chỗ trống, theo V.I. Lênin: “Quan điểm về đời sống, về thực tiễn phải là … của lý luận nhận thức”?",
+    "options": [
+      "Quan điểm không cơ bản.",
+      "Quan điểm đầu tiên.",
+      "Quan điểm thứ yếu.",
+      "Quan điểm thứ nhất và cơ bản."
+    ],
+    "correctIndex": 3,
+    "hint": "Câu trích nổi tiếng của V.I.Lênin về vai trò của thực tiễn.",
+    "explanation": "V.I.Lênin khẳng định: 'Quan điểm về đời sống, về thực tiễn, phải là quan điểm thứ nhất và cơ bản của lý luận nhận thức'."
+  },
+  {
+    "id": 63,
+    "topic": 2,
+    "question": "Hiện nay, các thế lực thù địch thường xuyên xuyên tạc lịch sử, xóa bỏ hoàn toàn những thành tựu của công cuộc đổi mới và xây dựng đất nước ta. Luận điệu đó là biểu hiện của quan điểm sai lầm nào sau đây?",
+    "options": [
+      "Kế thừa có chọn lọc.",
+      "Phát triển tuần tự.",
+      "Phủ định biện chứng.",
+      "Phủ định sạch trơn."
+    ],
+    "correctIndex": 3,
+    "hint": "Xóa bỏ hoàn toàn, không kế thừa giá trị tích cực.",
+    "explanation": "Phủ định sạch trơn (phủ định siêu hình) là xóa bỏ hoàn toàn cái cũ một cách phiến diện, đối lập với phủ định biện chứng có tính kế thừa."
+  },
+  {
+    "id": 64,
+    "topic": 2,
+    "question": "Mâu thuẫn nào nổi lên hàng đầu ở một giai đoạn phát triển của sự vật và quy định các mâu thuẫn khác?",
+    "options": [
+      "Mâu thuẫn thứ yếu.",
+      "Mâu thuẫn bên ngoài.",
+      "Mâu thuẫn chủ yếu.",
+      "Mâu thuẫn đối kháng."
+    ],
+    "correctIndex": 2,
+    "hint": "Cần phân biệt với 'mâu thuẫn cơ bản' (tồn tại suốt toàn bộ quá trình).",
+    "explanation": "Mâu thuẫn chủ yếu là mâu thuẫn nổi lên hàng đầu ở một giai đoạn phát triển nhất định của sự vật, chi phối các mâu thuẫn khác trong giai đoạn đó."
+  },
+  {
+    "id": 65,
+    "topic": 3,
+    "question": "Theo quan điểm của chủ nghĩa Mác - Lênin, đến giai đoạn cao của xã hội cộng sản, nhà nước sẽ như thế nào?",
+    "options": [
+      "Biến thành một tổ chức tôn giáo tâm linh.",
+      "Tự tiêu vong khi không còn giai cấp.",
+      "Tăng cường tối đa bộ máy trấn áp vũ trang.",
+      "Trở nên bất biến và tồn tại vĩnh viễn."
+    ],
+    "correctIndex": 1,
+    "hint": "Nhà nước là sản phẩm của mâu thuẫn giai cấp.",
+    "explanation": "Khi xã hội không còn giai cấp và đối kháng giai cấp, chức năng thống trị chính trị không còn cần thiết nữa nên nhà nước sẽ tự tiêu vong."
+  },
+  {
+    "id": 66,
+    "topic": 2,
+    "question": "Theo quan điểm của chủ nghĩa duy vật biện chứng, luận điểm nào sau đây là SAI?",
+    "options": [
+      "Phủ định biện chứng không xoá bỏ tất cả cái cũ.",
+      "Phủ định biện chứng loại bỏ những yếu tố không thích hợp của cái cũ.",
+      "Phủ định biện chứng xoá bỏ cái cũ hoàn toàn.",
+      "Phủ định biện chứng giữ lại và cải biến những yếu tố thích hợp của cái cũ."
+    ],
+    "correctIndex": 2,
+    "hint": "Tìm câu mang nội dung phủ định siêu hình.",
+    "explanation": "Phủ định biện chứng mang tính kế thừa, chỉ loại bỏ những yếu tố lỗi thời và giữ lại, cải biến những hạt nhân hợp lý của cái cũ, chứ không xóa bỏ hoàn toàn."
+  },
+  {
+    "id": 67,
+    "topic": 3,
+    "question": "Nội dung của việc đổi mới kinh tế ở Việt Nam được đề ra tại Đại hội Đảng toàn quốc lần thứ VI là gì?",
+    "options": [
+      "Lấy thành phần kinh tế tư nhân làm nền tảng.",
+      "Xóa bỏ mô hình kinh tế theo cơ chế tập trung quan liêu bao cấp, chuyển sang kinh tế hàng hóa.",
+      "Chuyển mô hình kinh tế với cơ cấu kinh tế nhiều thành phần sang mô hình kinh tế với cơ cấu ít thành phần cơ bản.",
+      "Xóa bỏ mô hình kinh tế hàng hóa để chuyển sang mô hình kinh tế theo cơ chế tập trung, quan liêu, bao cấp."
+    ],
+    "correctIndex": 1,
+    "hint": "Bước ngoặt Đổi mới năm 1986.",
+    "explanation": "Đại hội VI (1986) quyết định xóa bỏ cơ chế tập trung quan liêu bao cấp, chuyển sang phát triển nền kinh tế hàng hóa nhiều thành phần theo định hướng XHCN."
+  },
+  {
+    "id": 68,
+    "topic": 3,
+    "question": "Theo quan niệm của chủ nghĩa duy vật lịch sử, đâu là quan điểm đúng về con người?",
+    "options": [
+      "Con người chỉ cần cải tạo chứ không cần phải hòa hợp với giới tự nhiên.",
+      "Con người chỉ cần tuân theo các quy luật xã hội.",
+      "Con người là một bộ phận của giới tự nhiên.",
+      "Con người sáng tạo ra toàn bộ giới tự nhiên."
+    ],
+    "correctIndex": 2,
+    "hint": "Con người vừa là thực thể tự nhiên vừa là thực thể xã hội.",
+    "explanation": "Con người là sản phẩm của quá trình tiến hóa lâu dài của giới tự nhiên và là một bộ phận hữu cơ của giới tự nhiên, gắn bó mật thiết với tự nhiên."
+  },
+  {
+    "id": 69,
+    "topic": 1,
+    "question": "Vì sao triết học chỉ có thể ra đời khi tư duy con người đạt đến trình độ trừu tượng và khái quát hóa nhất định?",
+    "options": [
+      "Vì con người đã hoàn toàn làm chủ tự nhiên.",
+      "Vì xã hội không còn sự phân công lao động.",
+      "Vì con người có khả năng khái quát những tri thức riêng lẻ thành hệ thống tri thức lý luận chung nhất về thế giới.",
+      "Vì con người không còn cần đến nhận thức cảm tính."
+    ],
+    "correctIndex": 2,
+    "hint": "Triết học là hệ thống tri thức lý luận chung nhất.",
+    "explanation": "Triết học nghiên cứu những quy luật chung nhất của tự nhiên, xã hội và tư duy nên chỉ ra đời khi năng lực tư duy trừu tượng đủ sức khái quát các tri thức riêng lẻ thành hệ thống lý luận."
+  },
+  {
+    "id": 70,
+    "topic": 2,
+    "question": "Trong định nghĩa vật chất của Lênin, thuộc tính nào là cơ bản nhất để phân biệt vật chất với ý thức?",
+    "options": [
+      "Có khối lượng và quảng tính.",
+      "Không có khối lượng.",
+      "Thực tại khách quan.",
+      "Vận động và biến đổi."
+    ],
+    "correctIndex": 2,
+    "hint": "Tồn tại độc lập, không lệ thuộc vào ý thức và cảm giác.",
+    "explanation": "Thuộc tính chung nhất, bản chất nhất của vật chất là 'thực tại khách quan' — tồn tại ở ngoài và không lệ thuộc vào ý thức con người."
+  },
+  {
+    "id": 71,
+    "topic": 3,
+    "question": "Đâu là hình thức đấu tranh đầu tiên của giai cấp vô sản chống giai cấp tư sản?",
+    "options": [
+      "Đấu tranh tư tưởng.",
+      "Đấu tranh chính trị.",
+      "Đấu tranh văn hoá.",
+      "Đấu tranh kinh tế."
+    ],
+    "correctIndex": 3,
+    "hint": "Đòi tăng lương, giảm giờ làm, cải thiện điều kiện lao động.",
+    "explanation": "Ba hình thức đấu tranh cơ bản của GCVS là đấu tranh kinh tế, đấu tranh chính trị và đấu tranh tư tưởng; trong đó đấu tranh kinh tế xuất hiện đầu tiên nhưng đấu tranh chính trị giữ vai trò cao nhất."
+  },
+  {
+    "id": 72,
+    "topic": 3,
+    "question": "C.Mác khẳng định: “Con người trước hết phải cần ăn, uống, chỗ ở và mặc đã rồi mới có thể làm chính trị, khoa học, nghệ thuật, tôn giáo được”. Luận điểm trên nhấn mạnh vai trò quyết định hình thức nào của thực tiễn?",
+    "options": [
+      "Hoạt động chính trị - xã hội.",
+      "Hoạt động sáng tạo nghệ thuật.",
+      "Hoạt động sản xuất vật chất.",
+      "Hoạt động thực nghiệm khoa học."
+    ],
+    "correctIndex": 2,
+    "hint": "Tạo ra lương thực, quần áo, nhà ở duy trì sự tồn tại của con người.",
+    "explanation": "Sản xuất vật chất là điều kiện tiên quyết bảo đảm sự tồn tại của loài người và là cơ sở cho mọi hoạt động chính trị, khoa học, nghệ thuật, tôn giáo."
+  },
+  {
+    "id": 73,
+    "topic": 1,
+    "question": "Lịch sử phép biện chứng đã phát triển tuần tự qua những hình thức cơ bản nào?",
+    "options": [
+      "Phép biện chứng tự phát, phép biện chứng duy tâm, phép biện chứng duy vật.",
+      "Phép biện chứng duy tâm, phép biện chứng duy vật, phép biện chứng tự phát.",
+      "Phép biện chứng tự phát, phép biện chứng duy vật, phép biện chứng duy tâm.",
+      "Phép biện chứng duy vật, phép biện chứng tự phát, phép biện chứng duy tâm."
+    ],
+    "correctIndex": 0,
+    "hint": "Cổ đại -> Cổ điển Đức -> Chủ nghĩa Mác.",
+    "explanation": "Ba hình thức lịch sử của phép biện chứng là: Phép biện chứng tự phát thời cổ đại -> Phép biện chứng duy tâm cổ điển Đức -> Phép biện chứng duy vật của Mác và Ăngghen."
+  },
+  {
+    "id": 74,
+    "topic": 1,
+    "question": "Quan điểm: “Bản chất thế giới là ý thức” là của trường phái triết học nào?",
+    "options": [
+      "Nhị nguyên.",
+      "Chủ nghĩa duy vật biện chứng.",
+      "Chủ nghĩa duy tâm.",
+      "Chủ nghĩa duy vật siêu hình."
+    ],
+    "correctIndex": 2,
+    "hint": "Coi tinh thần/ý thức là cái có trước, quyết định vật chất.",
+    "explanation": "Chủ nghĩa duy tâm khẳng định ý thức, tinh thần là tính thứ nhất, là bản chất và nguồn gốc sản sinh ra thế giới vật chất."
+  },
+  {
+    "id": 75,
+    "topic": 3,
+    "question": "Trong các đặc trưng của giai cấp thì đặc trưng nào giữ vai trò chi phối?",
+    "options": [
+      "Khác nhau về địa vị trong hệ thống tổ chức xã hội.",
+      "Khác nhau về phần hưởng thụ của cải của xã hội.",
+      "Khác nhau về quan hệ sở hữu tư liệu sản xuất xã hội.",
+      "Khác nhau về vai trò trong tổ chức lao động xã hội."
+    ],
+    "correctIndex": 2,
+    "hint": "Theo định nghĩa giai cấp của V.I.Lênin.",
+    "explanation": "Trong định nghĩa giai cấp của Lênin, sự khác nhau về quan hệ đối với tư liệu sản xuất (quyền sở hữu) là đặc trưng cơ bản nhất, chi phối các đặc trưng còn lại."
+  },
+  {
+    "id": 76,
+    "topic": 2,
+    "question": "Phép biện chứng duy vật nghiên cứu những quy luật nào?",
+    "options": [
+      "Quy luật riêng.",
+      "Quy luật phổ biến trong tự nhiên, xã hội, tư duy.",
+      "Quy luật đặc thù.",
+      "Quy luật chung chỉ ở một số lĩnh vực."
+    ],
+    "correctIndex": 1,
+    "hint": "Những quy luật chung nhất chi phối cả 3 lĩnh vực.",
+    "explanation": "Phép biện chứng duy vật là khoa học về những quy luật phổ biến nhất của sự vận động và phát triển của tự nhiên, xã hội và tư duy."
+  },
+  {
+    "id": 77,
+    "topic": 3,
+    "question": "Nếu \"sùng bái cá nhân\", thổi phồng vai trò của lãnh tụ, sai lầm cốt lõi về mặt phương pháp luận của tư duy này là gì?",
+    "options": [
+      "Đã xem nhẹ tính tất yếu của các quy luật khách quan trong tự nhiên.",
+      "Đã tuyệt đối hóa vai trò sáng tạo lịch sử của quần chúng nhân dân.",
+      "Đã phủ nhận hoàn toàn vai trò của các điều kiện kinh tế - xã hội.",
+      "Đã vi phạm nguyên tắc kết hợp hài hòa, tách rời mối quan hệ biện chứng giữa quần chúng nhân dân và lãnh tụ."
+    ],
+    "correctIndex": 3,
+    "hint": "Quần chúng nhân dân mới là người sáng tạo chân chính ra lịch sử; lãnh tụ gắn bó với quần chúng.",
+    "explanation": "Chủ nghĩa sùng bái cá nhân tách rời lãnh tụ khỏi quần chúng nhân dân, thổi phồng cá nhân và hạ thấp vai trò sáng tạo lịch sử của quần chúng."
+  },
+  {
+    "id": 78,
+    "topic": 2,
+    "question": "Đâu không phải là quan điểm của chủ nghĩa duy vật biện chứng về chất?",
+    "options": [
+      "Chất là phạm trù triết học.",
+      "Chất biến đổi nhanh, lượng biến đổi chậm.",
+      "Chất là sự thống nhất hữu cơ của những thuộc tính làm cho sự vật là nó chứ không phải cái khác.",
+      "Chất chỉ tính quy định khách quan vốn có của sự vật."
+    ],
+    "correctIndex": 1,
+    "hint": "Ngược lại: lượng thường xuyên biến đổi, còn chất tương đối ổn định.",
+    "explanation": "Trong mối quan hệ lượng - chất, lượng là yếu tố động, thường xuyên biến đổi nhanh; còn chất có tính ổn định tương đối nên biến đổi chậm hơn."
+  },
+  {
+    "id": 79,
+    "topic": 3,
+    "question": "Sự tác động của kiến trúc thượng tầng đối với cơ sở hạ tầng trước hết và chủ yếu thông qua yếu tố nào?",
+    "options": [
+      "Ý thức đạo đức.",
+      "Đường lối của Đảng và chính sách của nhà nước.",
+      "Văn hóa xã hội.",
+      "Nghệ thuật, tôn giáo."
+    ],
+    "correctIndex": 1,
+    "hint": "Công cụ quyền lực chính trị và pháp luật trực tiếp điều tiết kinh tế.",
+    "explanation": "Kiến trúc thượng tầng tác động mạnh mẽ trở lại cơ sở hạ tầng chủ yếu thông qua đường lối, chủ trương của Đảng cầm quyền và chính sách, pháp luật của Nhà nước."
+  },
+  {
+    "id": 80,
+    "topic": 2,
+    "question": "Trong hoạt động nhận thức và thực tiễn, quan điểm lịch sử – cụ thể yêu cầu như thế nào?",
+    "options": [
+      "Không chú ý đến không gian, thời gian của sự vật.",
+      "Cần chú ý đến điều kiện, hoàn cảnh lịch sử- cụ thể của sự vật, hiện tượng đó sinh ra, tồn tại, phát triển.",
+      "Không cần chú ý đến điều kiện, hoàn cảnh lịch sử trong sự tồn tại và phát triển của sự vật.",
+      "Không cần chú ý đến điều kiện, hoàn cảnh lịch sử, môi trường cụ thể của sự vật sinh ra."
+    ],
+    "correctIndex": 1,
+    "hint": "Gắn với không gian, thời gian và điều kiện cụ thể.",
+    "explanation": "Nguyên tắc lịch sử - cụ thể đòi hỏi khi xem xét sự vật phải đặt nó trong đúng không gian, thời gian và hoàn cảnh lịch sử cụ thể mà nó sinh thành, tồn tại và phát triển."
+  },
+  {
+    "id": 81,
+    "topic": 3,
+    "question": "Quy luật nào đóng vai trò là nền tảng nhất cho việc đề ra chủ trương, đường lối của Đảng Cộng sản Việt Nam?",
+    "options": [
+      "Quy luật biện chứng giữa tồn tại xã hội và ý thức xã hội.",
+      "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất.",
+      "Quy luật đấu tranh giai cấp.",
+      "Quy luật về mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng của xã hội."
+    ],
+    "correctIndex": 1,
+    "hint": "Quy luật cơ bản nhất chi phối sự vận động của mọi hình thái kinh tế - xã hội.",
+    "explanation": "Quy luật QHSX phù hợp với trình độ phát triển của LLSX là quy luật cơ bản nhất của sự phát triển xã hội, làm nền tảng khoa học cho đường lối đổi mới của Đảng."
+  },
+  {
+    "id": 82,
+    "topic": 1,
+    "question": "Theo quan điểm của chủ nghĩa duy vật biện chứng, nội dung nào thể hiện đúng mặt bản thể luận của vấn đề cơ bản của triết học?",
+    "options": [
+      "Con người có khả năng nhận thức thế giới hay không?",
+      "Con người cần lựa chọn phương pháp nhận thức nào?",
+      "Mối quan hệ giữa cá nhân và xã hội như thế nào?",
+      "Vật chất và ý thức, cái nào có trước, cái nào quyết định cái nào?"
+    ],
+    "correctIndex": 3,
+    "hint": "Mặt thứ nhất của vấn đề cơ bản của triết học.",
+    "explanation": "Vấn đề cơ bản của triết học gồm 2 mặt: mặt thứ nhất (bản thể luận) hỏi giữa vật chất và ý thức cái nào có trước, cái nào quyết định; mặt thứ hai (nhận thức luận) hỏi con người có khả năng nhận thức thế giới không."
+  },
+  {
+    "id": 83,
+    "topic": 3,
+    "question": "Các yếu tố cơ bản cấu thành lực lượng sản xuất bao gồm:",
+    "options": [
+      "Người lao động và đối tượng lao động.",
+      "Người lao động và tư liệu sản xuất.",
+      "Người lao động và tư liệu lao động.",
+      "Người lao động và công cụ lao động."
+    ],
+    "correctIndex": 1,
+    "hint": "Tư liệu sản xuất bao gồm cả tư liệu lao động và đối tượng lao động.",
+    "explanation": "Lực lượng sản xuất bao gồm 2 nhân tố cấu thành cơ bản: Người lao động (sức khỏe, trí tuệ, kỹ năng) và Tư liệu sản xuất (đối tượng lao động + tư liệu lao động)."
+  },
+  {
+    "id": 84,
+    "topic": 3,
+    "question": "Nguồn gốc sâu xa dẫn đến cách mạng xã hội là gì?",
+    "options": [
+      "Mâu thuẫn giữa lực lượng sản xuất và quan hệ sản xuất.",
+      "Mâu thuẫn giai cấp gay gắt không thể điều hòa được.",
+      "Mâu thuẫn giữa lợi ích của các giai cấp.",
+      "Mâu thuẫn giữa tồn tại xã hội và ý thức xã hội."
+    ],
+    "correctIndex": 0,
+    "hint": "Còn mâu thuẫn giai cấp gay gắt là nguyên nhân trực tiếp.",
+    "explanation": "Nguồn gốc sâu xa của cách mạng xã hội là mâu thuẫn giữa lực lượng sản xuất mới tiến bộ với quan hệ sản xuất cũ lỗi thời kìm hãm nó."
+  },
+  {
+    "id": 85,
+    "topic": 2,
+    "question": "Theo quan điểm của chủ nghĩa duy vật biện chứng, nhận định nào sau đây là đúng?",
+    "options": [
+      "Không có sự đấu tranh thì vẫn có sự thống nhất của các mặt đối lập.",
+      "Sự đấu tranh của các mặt đối lập mang tính tương đối.",
+      "Không có sự thống nhất thì vẫn có sự đấu tranh của các mặt đối lập.",
+      "Sự thống nhất và đấu tranh của các mặt đối lập là không thể tách rời nhau."
+    ],
+    "correctIndex": 3,
+    "hint": "Thống nhất và đấu tranh luôn tồn tại đồng thời trong một mâu thuẫn biện chứng.",
+    "explanation": "Trong bất kỳ mâu thuẫn biện chứng nào, sự thống nhất và sự đấu tranh giữa các mặt đối lập luôn gắn bó không thể tách rời nhau."
+  },
+  {
+    "id": 86,
+    "topic": 3,
+    "question": "Điền thêm từ để hoàn thiện nhận định sau đây của Ph.Ăngghen: “Điểm khác biệt căn bản giữa xã hội loài người với xã hội loài vật là ở chỗ: loài vật may mắn lắm chỉ hái lượm trong khi con người lại…”?",
+    "options": [
+      "Tiến hành lao động.",
+      "Tư duy.",
+      "Sản xuất.",
+      "Biết sáng tạo."
+    ],
+    "correctIndex": 2,
+    "hint": "Loài vật chỉ hái lượm cái có sẵn, còn con người chế tạo công cụ để...",
+    "explanation": "Ph.Ăngghen viết: 'Điểm khác biệt căn bản giữa xã hội loài người với xã hội loài vật là ở chỗ: loài vật may mắn lắm chỉ hái lượm trong khi con người lại sản xuất'."
+  },
+  {
+    "id": 87,
+    "topic": 1,
+    "question": "Quan điểm: “Thế giới vật chất chỉ là sản phẩm do ý thức hoặc tinh thần tạo ra” thuộc trường phái triết học nào?",
+    "options": [
+      "Chủ nghĩa duy tâm.",
+      "Chủ nghĩa duy vật biện chứng.",
+      "Chủ nghĩa duy vật chất phác.",
+      "Chủ nghĩa duy vật siêu hình."
+    ],
+    "correctIndex": 0,
+    "hint": "Coi ý thức quyết định vật chất.",
+    "explanation": "Quan điểm cho rằng ý thức, tinh thần là cái có trước và sản sinh ra thế giới vật chất thuộc về chủ nghĩa duy tâm."
+  },
+  {
+    "id": 88,
+    "topic": 3,
+    "question": "Ở Việt Nam hiện nay, vì sao việc xoá bỏ các tập quán lạc hậu trong xây dựng đời sống tinh thần không thể tiến hành nóng vội?",
+    "options": [
+      "Vì đời sống tinh thần hoàn toàn tách rời điều kiện vật chất",
+      "Vì ý thức xã hội thường lạc hậu hơn tồn tại xã hội",
+      "Vì ý thức xã hội luôn biến đổi nhanh hơn tồn tại xã hội",
+      "Vì mọi tập quán truyền thống đều mang giá trị tích cực"
+    ],
+    "correctIndex": 1,
+    "hint": "Tập quán tâm lý ăn sâu bám rễ lâu dài.",
+    "explanation": "Ý thức xã hội có tính lạc hậu hơn tồn tại xã hội do sức ì của thói quen, tập quán lâu đời, nên muốn cải tạo phải kiên trì đồng bộ cả kinh tế lẫn giáo dục."
+  },
+  {
+    "id": 89,
+    "topic": 2,
+    "question": "Chọn cụm từ để điền vào chỗ trống theo quan điểm duy vật biện chứng: “Không gian và thời gian….”?",
+    "options": [
+      "Tồn tại độc lập với vật chất vận động",
+      "Mang tính chủ quan",
+      "Không gian một chiều và thời gian ba chiều",
+      "Gắn liền với nhau và với vật chất vận động"
+    ],
+    "correctIndex": 3,
+    "hint": "Là hình thức tồn tại của vật chất vận động.",
+    "explanation": "Chủ nghĩa duy vật biện chứng khẳng định không gian (3 chiều) và thời gian (1 chiều) là hình thức tồn tại khách quan của vật chất, gắn liền với nhau và với vật chất vận động."
+  },
+  {
+    "id": 90,
+    "topic": 2,
+    "question": "Trong nhiệm vụ đưa đất nước thoát khỏi chế độ thực dân phong kiến thì Cách mạng tháng Tám năm 1945 là thực hiện theo hình thức bước nhảy nào?",
+    "options": [
+      "Bước nhảy đột biến",
+      "Bước nhảy toàn bộ",
+      "Bước nhảy tức thời",
+      "Bước nhảy cục bộ"
+    ],
+    "correctIndex": 1,
+    "hint": "Làm thay đổi căn bản về chất trên toàn bộ chế độ xã hội.",
+    "explanation": "Cách mạng tháng Tám 1945 đã làm thay đổi căn bản chế độ chính trị - xã hội trên phạm vi toàn quốc, chuyển từ thuộc địa nửa phong kiến sang độc lập dân tộc -> bước nhảy toàn bộ."
+  },
+  {
+    "id": 91,
+    "topic": 3,
+    "question": "Yếu tố nào đóng vai trò quan trọng nhất trong kết cấu của tồn tại xã hội?",
+    "options": [
+      "Dân số và mật độ dân số",
+      "Điều kiện tự nhiên - hoàn cảnh địa lý, dân số và mật độ dân số",
+      "Phương thức sản xuất",
+      "Điều kiện tự nhiên - hoàn cảnh địa lý"
+    ],
+    "correctIndex": 2,
+    "hint": "Gồm 3 yếu tố: hoàn cảnh địa lý, dân số và ... vật chất.",
+    "explanation": "Tồn tại xã hội gồm 3 yếu tố: điều kiện tự nhiên - địa lý, dân số và phương thức sản xuất vật chất; trong đó phương thức sản xuất giữ vai trò quyết định nhất."
+  },
+  {
+    "id": 92,
+    "topic": 2,
+    "question": "Theo quan điểm của chủ nghĩa duy vật biện chứng, đặc trưng cơ bản của nhận thức cảm tính là gì?",
+    "options": [
+      "Mang lại cho con người tri thức khoa học",
+      "Giúp con người rút ra được bản chất, quy luật của sự vật",
+      "Mang lại cho con người tri thức lý luận, chỉ ra bản chất của sự vật",
+      "Mang lại cho con người tri thức kinh nghiệm"
+    ],
+    "correctIndex": 3,
+    "hint": "Chưa đi sâu vào bản chất, quy luật bên trong.",
+    "explanation": "Nhận thức cảm tính phản ánh bề ngoài thông qua giác quan nên mang lại tri thức kinh nghiệm trực tiếp, chưa khái quát thành tri thức lý luận khoa học."
+  },
+  {
+    "id": 93,
+    "topic": 3,
+    "question": "Đâu KHÔNG phải là đáp án đúng: Ở Việt Nam muốn xây dựng và hoàn thiện kiến trúc thượng tầng xã hội chủ nghĩa chúng ta phải làm gì?",
+    "options": [
+      "Đánh bại mọi âm mưu chống phá của các thế lực thù địch",
+      "Xuất phát từ khuynh hướng chủ quan duy ý chí",
+      "Tích cực chủ động khắc phục tàn dư của xã hội cũ",
+      "Xuất phát từ những đòi hỏi khách quan của sự phát triển kinh tế - xã hội"
+    ],
+    "correctIndex": 1,
+    "hint": "Chủ quan duy ý chí là sai lầm cần tránh.",
+    "explanation": "Xây dựng kiến trúc thượng tầng phải xuất phát từ quy luật khách quan và thực tiễn kinh tế - xã hội, tuyệt đối tránh khuynh hướng chủ quan duy ý chí."
+  },
+  {
+    "id": 94,
+    "topic": 1,
+    "question": "Trường phái triết học nào cho rằng ý thức là tính thứ nhất và từ đó sinh ra tất cả?",
+    "options": [
+      "Chủ nghĩa duy vật biện chứng",
+      "Chủ nghĩa duy vật siêu hình",
+      "Chủ nghĩa duy tâm",
+      "Chủ nghĩa duy vật cổ đại"
+    ],
+    "correctIndex": 2,
+    "hint": "Đặt ý thức lên trước vật chất.",
+    "explanation": "Mọi trường phái chủ nghĩa duy tâm đều coi ý thức, tinh thần là tính thứ nhất, tồn tại trước và quyết định thế giới vật chất."
+  },
+  {
+    "id": 95,
+    "topic": 3,
+    "question": "Quan niệm đúng về con người theo quan điểm của chủ nghĩa duy vật lịch sử?",
+    "options": [
+      "Con người chỉ chịu sự tác động của quy luật sinh học",
+      "Con người đã có nhân cách ngay từ khi mới sinh ra",
+      "Con người là thực thể sinh học - xã hội",
+      "Con người chỉ chịu sự tác động của quy luật xã hội"
+    ],
+    "correctIndex": 2,
+    "hint": "Thống nhất giữa hai mặt tự nhiên và xã hội.",
+    "explanation": "Chủ nghĩa duy vật lịch sử khẳng định con người là một thực thể thống nhất giữa mặt sinh học (tự nhiên) và mặt xã hội."
+  },
+  {
+    "id": 96,
+    "topic": 3,
+    "question": "Trong đại dịch toàn cầu, dù đời sống vật chất gặp nhiều khó khăn, nhưng nhiều cộng đồng phát huy cao tinh thần đoàn kết, tương thân tương ái, vượt qua nghịch cảnh. Hiện tượng này phản ánh?",
+    "options": [
+      "Tính lạc hậu, bảo thủ của ý thức xã hội trước những biến động của đời sống vật chất.",
+      "Sự tuyệt đối độc lập hoàn toàn của ý thức xã hội không chịu bất kỳ sự chi phối nào của kinh tế.",
+      "Tính vượt trước và khả năng tác động trở lại tích cực của ý thức xã hội, nhằm thúc đẩy hoặc định hướng việc giải quyết các mâu thuẫn trong đời sống vật chất.",
+      "Ý thức xã hội luôn hoàn toàn phụ thuộc một cách thụ động, máy móc vào tồn tại xã hội trong mọi khoảnh khắc."
+    ],
+    "correctIndex": 2,
+    "hint": "Sức mạnh tinh thần tác động tích cực trở lại đời sống vật chất.",
+    "explanation": "Ý thức xã hội tiến bộ (tinh thần đoàn kết, nhân ái) có tính độc lập tương đối, định hướng hành động thực tiễn giúp cộng đồng vượt qua khó khăn vật chất."
+  },
+  {
+    "id": 97,
+    "topic": 2,
+    "question": "Đâu là quan điểm của chủ nghĩa duy vật biện chứng về vận động?",
+    "options": [
+      "Có vận động nhưng không có vật chất",
+      "Vận động chỉ là sự tăng giảm về số lượng",
+      "Vận động tách rời vật chất",
+      "Vận động là tuyệt đối, đứng im là tương đối"
+    ],
+    "correctIndex": 3,
+    "hint": "Vận động là phương thức tồn tại của vật chất.",
+    "explanation": "Vận động gắn liền với vật chất, mang tính tuyệt đối, vĩnh viễn; còn đứng im chỉ là tương đối, tạm thời trong một mối quan hệ và hình thức vận động cụ thể."
+  },
+  {
+    "id": 98,
+    "topic": 2,
+    "question": "Theo quan điểm của chủ nghĩa duy vật biện chứng, các mối liên hệ có các tính chất nào?",
+    "options": [
+      "Tính chủ quan, tính phổ biến, tính cụ thể",
+      "Tính khách quan, tính phổ biến, tính đa dạng phong phú",
+      "Tính phổ biến, tính chủ quan, tính đa dạng, phong phú",
+      "Tính khách quan, tính phổ biến, tính cô lập"
+    ],
+    "correctIndex": 1,
+    "hint": "3 tính chất cơ bản của nguyên lý mối liên hệ phổ biến.",
+    "explanation": "Mối liên hệ phổ biến có 3 tính chất cơ bản: Tính khách quan, Tính phổ biến và Tính đa dạng, phong phú."
+  },
+  {
+    "id": 99,
+    "topic": 3,
+    "question": "C.Mác và Ph.Ăngghen nói: “Ngay cả chủ nghĩa cộng sản phát triển cũng trực tiếp bắt nguồn từ chủ nghĩa duy vật Pháp” thể hiện đặc điểm nào?",
+    "options": [
+      "Ý thức xã hội lạc hậu so với tồn tại xã hội",
+      "Ý thức xã hội có tính kế thừa",
+      "Ý thức xã hội tác động trở lại tồn tại xã hội",
+      "Tính vượt trước của ý thức xã hội"
+    ],
+    "correctIndex": 1,
+    "hint": "Tư tưởng thời đại sau phát triển trên nền tảng tư tưởng đi trước.",
+    "explanation": "Tư tưởng của một thời đại luôn có sự tiếp thu, kế thừa có chọn lọc những giá trị tư tưởng từ các giai đoạn lịch sử trước đó."
+  },
+  {
+    "id": 100,
+    "topic": 2,
+    "question": "Bổ sung để được một câu đúng theo quan điểm của chủ nghĩa duy vật biện chứng: “Phép biện chứng cho rằng, sự đấu tranh của các mặt đối lập là... của các mặt đối lập”?",
+    "options": [
+      "Là sự phủ định siêu hình",
+      "Sự thủ tiêu lẫn nhau",
+      "Tương đối",
+      "Sự bài trừ, phủ định lẫn nhau"
+    ],
+    "correctIndex": 3,
+    "hint": "Khái niệm 'đấu tranh của các mặt đối lập' trong quy luật mâu thuẫn.",
+    "explanation": "Đấu tranh giữa các mặt đối lập là sự tác động qua lại theo xu hướng bài trừ và phủ định lẫn nhau giữa các mặt đó."
+  }
+]

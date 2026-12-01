@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bold open philosophy book silhouette centered in 66dp safe zone (coords ~24..84) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,37 C45,33 34,33 27,36 L27,69 C34,66 45,66 52,70 Z" />
+    <path
+        android:fillColor="#F3E8FF"
+        android:pathData="M56,37 C63,33 74,33 81,36 L81,69 C74,66 63,66 56,70 Z" />
+    <!-- Electric gold Quizizz-style lightning spark above/over center -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M57,24 L45,48 L54,48 L50,64 L65,41 L55,41 Z" />
+    <!-- Gold base ribbon accent -->
+    <path
+        android:fillColor="#00C985"
+        android:pathData="M34,74 L74,74 C75.6,74 77,75.4 77,77 C77,78.6 75.6,80 74,80 L34,80 C32.4,80 31,78.6 31,77 C31,75.4 32.4,74 34,74 Z" />
+</vector>

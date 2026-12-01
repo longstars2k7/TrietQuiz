@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "817360382819",
+    "project_id": "gen-lang-client-0746280578",
+    "storage_bucket": "gen-lang-client-0746280578.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:817360382819:android:0c03d07a3c90220cda0156",
+        "android_client_info": {
+          "package_name": "com.aistudio.trietquiz.vkmpqr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNYpdOOfAZ3BuWhA8m7ZRGopMmamx6ocE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

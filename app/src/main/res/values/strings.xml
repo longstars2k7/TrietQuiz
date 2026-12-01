@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Triết Quiz</string>
+    <string name="nav_home">Ôn luyện</string>
+    <string name="nav_bank">Ngân hàng</string>
+    <string name="nav_stats">Tiến độ</string>
+    <string name="nav_settings">Cài đặt</string>
+</resources>
