@@ -97,6 +97,10 @@
     'Bộ môn Kinh tế - Luật'
   ];
 
+  const APP_RELEASE_URL = 'https://github.com/vudatz/UHLApp/releases/tag/trietquiz-v2.5.1';
+  const APK_DOWNLOAD_URL = 'https://github.com/vudatz/UHLApp/releases/download/trietquiz-v2.5.1/com.aistudio.trietquiz.vkmpqr-6.apk';
+  const IPA_DOWNLOAD_URL = 'https://github.com/vudatz/UHLApp/releases/download/trietquiz-v2.5.1/TrietQuiz-v2.5.1-unsigned.ipa';
+
   // =========================================================================
   // STATE & PERSISTENCE
   // =========================================================================
@@ -144,6 +148,12 @@
         totalStudySeconds: 0,
         todayStudySeconds: 0,
         lastStudyDateKey: currentLocalDateKey()
+      },
+      syncConfig: {
+        serverUrl: '',
+        syncCode: '',
+        autoSync: false,
+        lastSyncAt: 0
       }
     };
   }
@@ -176,7 +186,8 @@
         sessions: Array.isArray(parsed.sessions) ? parsed.sessions : [],
         gamification: { ...base.gamification, ...(parsed.gamification || {}) },
         studyGoal: { ...base.studyGoal, ...(parsed.studyGoal || {}) },
-        studyTime: mergedStudyTime
+        studyTime: mergedStudyTime,
+        syncConfig: { ...base.syncConfig, ...(parsed.syncConfig || {}) }
       };
     } catch {
       return base;
@@ -201,6 +212,9 @@
     bankTopicId: 0,
     bankFilter: 'ALL',
     bankExpandedId: null,
+    installGuideTab: 'android', // 'android' | 'ios'
+    syncBusy: false,
+    syncStatusText: '',
     arena: null,
     lastQuizRequest: { mode: 'PRACTICE', topicId: 0, masteryTargetPercent: 80, chapterUnitId: 0 }
   };
@@ -577,6 +591,103 @@
       store.gamification.lastPracticeEpochDay = todayEpochDay;
     }
     saveStore();
+    if (store.syncConfig.autoSync && store.syncConfig.serverUrl && store.syncConfig.syncCode) {
+      syncProgressToServer(true);
+    }
+  }
+
+  // =========================================================================
+  // PHP SERVER PROGRESS SYNC
+  // =========================================================================
+  function buildPhpEndpoint(baseUrl, query) {
+    const clean = (baseUrl || '').trim().replace(/\/+$/, '');
+    if (!clean) return '';
+    const sep = clean.includes('?') ? '&' : '?';
+    return `${clean}${sep}${query}`;
+  }
+
+  async function syncProgressToServer(silent = false) {
+    const serverUrl = (store.syncConfig.serverUrl || '').trim();
+    const syncCode = (store.syncConfig.syncCode || '').trim();
+    if (!serverUrl || !/^[a-zA-Z0-9_-]{3,64}$/.test(syncCode)) {
+      if (!silent) showToast('Nhập URL Server PHP và Mã đồng bộ hợp lệ (3–64 ký tự chữ/số/_/-).');
+      return;
+    }
+    ui.syncBusy = true;
+    ui.syncStatusText = 'Đang lưu tiến trình lên Server PHP...';
+    if (!silent) render();
+
+    try {
+      const payload = {
+        profile: { ...store.profile, avatarDataUrl: '' },
+        settings: store.settings,
+        progressMap: store.progressMap,
+        sessions: store.sessions,
+        gamification: store.gamification,
+        studyGoal: store.studyGoal,
+        studyTime: store.studyTime
+      };
+      const res = await fetch(buildPhpEndpoint(serverUrl, 'action=save'), {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ sync_code: syncCode, payload })
+      });
+      const data = await res.json();
+      if (!res.ok || !data.ok) {
+        throw new Error(data.error || `HTTP ${res.status}`);
+      }
+      store.syncConfig.lastSyncAt = data.updated_at || Date.now();
+      saveStore();
+      ui.syncStatusText = `Đã đồng bộ lên Server lúc ${new Date(store.syncConfig.lastSyncAt).toLocaleString('vi-VN')}`;
+      if (!silent) showToast('Đã lưu tiến trình lên Server PHP!');
+    } catch (err) {
+      ui.syncStatusText = `Lỗi đồng bộ: ${err.message || 'Không kết nối được Server PHP'}`;
+      if (!silent) showToast(ui.syncStatusText);
+    } finally {
+      ui.syncBusy = false;
+      if (!silent) render();
+    }
+  }
+
+  async function loadProgressFromServer() {
+    const serverUrl = (store.syncConfig.serverUrl || '').trim();
+    const syncCode = (store.syncConfig.syncCode || '').trim();
+    if (!serverUrl || !/^[a-zA-Z0-9_-]{3,64}$/.test(syncCode)) {
+      showToast('Nhập URL Server PHP và Mã đồng bộ hợp lệ (3–64 ký tự chữ/số/_/-).');
+      return;
+    }
+    ui.syncBusy = true;
+    ui.syncStatusText = 'Đang tải tiến trình từ Server PHP...';
+    render();
+
+    try {
+      const url = buildPhpEndpoint(serverUrl, `action=load&sync_code=${encodeURIComponent(syncCode)}`);
+      const res = await fetch(url);
+      const data = await res.json();
+      if (!res.ok || !data.ok || !data.payload) {
+        throw new Error(data.error || `HTTP ${res.status}`);
+      }
+      const p = data.payload;
+      if (p.profile) {
+        store.profile = { ...store.profile, ...p.profile, avatarDataUrl: store.profile.avatarDataUrl || '' };
+      }
+      if (p.settings) store.settings = { ...store.settings, ...p.settings, shuffleQuestions: true, shuffleOptions: true };
+      if (p.progressMap) store.progressMap = p.progressMap;
+      if (Array.isArray(p.sessions)) store.sessions = p.sessions;
+      if (p.gamification) store.gamification = { ...store.gamification, ...p.gamification };
+      if (p.studyGoal) store.studyGoal = { ...store.studyGoal, ...p.studyGoal };
+      if (p.studyTime) store.studyTime = { ...store.studyTime, ...p.studyTime };
+      store.syncConfig.lastSyncAt = data.updated_at || Date.now();
+      saveStore();
+      ui.syncStatusText = `Đã khôi phục tiến trình (cập nhật ${new Date(store.syncConfig.lastSyncAt).toLocaleString('vi-VN')})`;
+      showToast('Đã tải tiến trình từ Server PHP thành công!');
+    } catch (err) {
+      ui.syncStatusText = `Lỗi tải dữ liệu: ${err.message || 'Không kết nối được Server PHP'}`;
+      showToast(ui.syncStatusText);
+    } finally {
+      ui.syncBusy = false;
+      render();
+    }
   }
 
   // =========================================================================
@@ -1996,6 +2107,104 @@
           </div>
         </div>
 
+        <!-- PHP Server Progress Sync -->
+        <div class="card" style="display:flex;flex-direction:column;gap:12px;">
+          <div>
+            <div class="h-title" style="font-size:17px;color:var(--primary);">Đồng bộ tiến trình (Server PHP)</div>
+            <div style="font-size:12.5px;color:var(--on-surface-muted);margin-top:2px;">
+              Lưu trữ &amp; khôi phục XP, câu đã thuộc, lịch sử thi và mục tiêu học tập qua API PHP (`server-php/api.php`).
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="sync-server-url">URL Server PHP</label>
+            <input id="sync-server-url" class="input-box" type="url" placeholder="VD: https://domain-cua-ban.com/server-php/api.php" value="${escapeHtml(store.syncConfig.serverUrl)}" />
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="sync-code-input">Mã đồng bộ (3–64 ký tự chữ, số, _ hoặc -)</label>
+            <input id="sync-code-input" class="input-box" type="text" placeholder="VD: DH11TT03A-longpn" value="${escapeHtml(store.syncConfig.syncCode)}" />
+          </div>
+
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
+            <div>
+              <div style="font-weight:700;font-size:14px;">Tự động đồng bộ</div>
+              <div style="font-size:12px;color:var(--on-surface-muted);">Tự động gửi tiến trình lên Server sau mỗi lượt làm bài</div>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="sync-auto-switch" ${store.syncConfig.autoSync ? 'checked' : ''} />
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px;">
+            <button class="btn btn-primary" id="btn-sync-save" ${ui.syncBusy ? 'disabled' : ''}>Lưu lên Server</button>
+            <button class="btn btn-outline" id="btn-sync-load" ${ui.syncBusy ? 'disabled' : ''}>Tải từ Server</button>
+          </div>
+
+          ${ui.syncStatusText || store.syncConfig.lastSyncAt ? `
+            <div style="font-size:12px;color:var(--primary);font-weight:600;">
+              ${escapeHtml(ui.syncStatusText || `Đồng bộ gần nhất: ${new Date(store.syncConfig.lastSyncAt).toLocaleString('vi-VN')}`)}
+            </div>
+          ` : ''}
+        </div>
+
+        <!-- Download APK / IPA & Installation Guide -->
+        <div class="card" style="display:flex;flex-direction:column;gap:12px;" id="mobile-download-card">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+            <div>
+              <div class="h-title" style="font-size:17px;color:var(--primary);">Tải App (APK / IPA) &amp; Hướng dẫn cài đặt</div>
+              <div style="font-size:12.5px;color:var(--on-surface-muted);margin-top:2px;">
+                Phiên bản chính thức <strong>v2.5.1</strong> phát hành trên GitHub Releases.
+              </div>
+            </div>
+            <a href="${APP_RELEASE_URL}" target="_blank" rel="noopener noreferrer" class="pill" style="background:var(--primary-container);color:var(--primary);text-decoration:none;">
+              GitHub Release ↗
+            </a>
+          </div>
+
+          <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px;">
+            <a href="${APK_DOWNLOAD_URL}" target="_blank" rel="noopener noreferrer" download class="btn btn-primary" style="text-decoration:none;text-align:center;">
+              Tải Android (.apk)
+            </a>
+            <a href="${IPA_DOWNLOAD_URL}" target="_blank" rel="noopener noreferrer" download class="btn btn-crimson" style="text-decoration:none;text-align:center;">
+              Tải iOS (.ipa)
+            </a>
+          </div>
+
+          <div style="font-size:12px;color:var(--on-surface-muted);line-height:1.45;">
+            • Android: <span class="mono">com.aistudio.trietquiz.vkmpqr-6.apk</span> (25.6 MB)<br />
+            • iOS: <span class="mono">TrietQuiz-v2.5.1-unsigned.ipa</span> (4.1 MB)
+          </div>
+
+          <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px;">
+            <button class="chip install-guide-tab ${ui.installGuideTab === 'android' ? 'selected' : ''}" data-tab="android" style="justify-content:center;">
+              Hướng dẫn Android (APK)
+            </button>
+            <button class="chip install-guide-tab ${ui.installGuideTab === 'ios' ? 'selected' : ''}" data-tab="ios" style="justify-content:center;">
+              Hướng dẫn iOS (IPA)
+            </button>
+          </div>
+
+          ${ui.installGuideTab === 'android' ? `
+            <div style="padding:12px;border-radius:14px;background:var(--surface-variant);font-size:13px;line-height:1.55;">
+              <div style="font-weight:700;margin-bottom:4px;color:var(--primary);">Các bước cài đặt trên Android (.apk):</div>
+              1. Nhấn nút <strong>Tải Android (.apk)</strong> ở trên để tải tệp <span class="mono">com.aistudio.trietquiz.vkmpqr-6.apk</span>.<br />
+              2. Mở tệp vừa tải trong thông báo trình duyệt hoặc ứng dụng <strong>Tệp (Files)</strong>.<br />
+              3. Nếu được hỏi, bật <strong>Cho phép cài đặt từ nguồn này</strong> (Install unknown apps).<br />
+              4. Nhấn <strong>Cài đặt (Install)</strong> → chờ hoàn tất và mở <strong>Triết Quiz</strong>.
+            </div>
+          ` : `
+            <div style="padding:12px;border-radius:14px;background:var(--surface-variant);font-size:13px;line-height:1.55;">
+              <div style="font-weight:700;margin-bottom:4px;color:var(--title-red);">Các bước cài đặt trên iPhone / iPad (.ipa unsigned):</div>
+              1. Nhấn nút <strong>Tải iOS (.ipa)</strong> để tải <span class="mono">TrietQuiz-v2.5.1-unsigned.ipa</span>.<br />
+              2. Dùng công cụ ký &amp; cài IPA như <strong>Sideloadly</strong> (Windows/macOS), <strong>AltStore / SideStore</strong> (dùng Apple ID cá nhân), hoặc <strong>TrollStore</strong> (nếu thiết bị hỗ trợ).<br />
+              3. Sau khi cài, vào <strong>Cài đặt → Quyền riêng tư &amp; Bảo mật</strong> bật <strong>Chế độ nhà phát triển (Developer Mode)</strong> (iOS 16+).<br />
+              4. Vào <strong>Cài đặt → Cài đặt chung → Quản lý VPN &amp; Thiết bị</strong> → chọn tài khoản Apple ID và nhấn <strong>Tin cậy (Trust)</strong> để mở app.
+            </div>
+          `}
+        </div>
+
         <!-- Data & Reset -->
         <div class="card" style="display:flex;flex-direction:column;gap:12px;">
           <div>
@@ -2664,6 +2873,28 @@
       btn.addEventListener('click', () => {
         store.settings.themeMode = Number(btn.dataset.themeMode);
         saveStore();
+        render();
+      });
+    });
+
+    document.getElementById('sync-server-url')?.addEventListener('input', (e) => {
+      store.syncConfig.serverUrl = e.target.value;
+      saveStore();
+    });
+    document.getElementById('sync-code-input')?.addEventListener('input', (e) => {
+      store.syncConfig.syncCode = e.target.value;
+      saveStore();
+    });
+    document.getElementById('sync-auto-switch')?.addEventListener('change', (e) => {
+      store.syncConfig.autoSync = e.target.checked;
+      saveStore();
+    });
+    document.getElementById('btn-sync-save')?.addEventListener('click', () => syncProgressToServer(false));
+    document.getElementById('btn-sync-load')?.addEventListener('click', () => loadProgressFromServer());
+
+    document.querySelectorAll('.install-guide-tab').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        ui.installGuideTab = btn.dataset.tab;
         render();
       });
     });
