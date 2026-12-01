@@ -84,6 +84,19 @@
   const STUDY_DAY_LABELS = { 1: 'T2', 2: 'T3', 3: 'T4', 4: 'T5', 5: 'T6', 6: 'T7', 7: 'CN' };
   const STUDY_DAY_FULL = { 1: 'Thứ 2', 2: 'Thứ 3', 3: 'Thứ 4', 4: 'Thứ 5', 5: 'Thứ 6', 6: 'Thứ 7', 7: 'Chủ nhật' };
 
+  const FACULTY_OPTIONS = [
+    'Khoa Du lịch',
+    'Khoa Ngoại ngữ',
+    'Khoa Sư phạm',
+    'Khoa Công nghệ thông tin',
+    'Khoa Văn hóa',
+    'Khoa Môi trường',
+    'Khoa Thủy sản',
+    'Khoa Nghệ thuật',
+    'Khoa Khoa học cơ bản',
+    'Bộ môn Kinh tế - Luật'
+  ];
+
   // =========================================================================
   // STATE & PERSISTENCE
   // =========================================================================
@@ -96,7 +109,7 @@
     return {
       profile: {
         fullName: '',
-        faculty: 'Công nghệ thông tin',
+        faculty: 'Khoa Công nghệ thông tin',
         className: 'DH11TT03A',
         avatarDataUrl: '',
         isOnboarded: false
@@ -107,6 +120,7 @@
         shuffleQuestions: true,
         shuffleOptions: true,
         autoShowExplanation: true,
+        hapticFeedback: true,
         soundEnabled: true,
         themeMode: 1 // 0=System, 1=Light(default), 2=Dark
       },
@@ -146,8 +160,17 @@
         mergedStudyTime.todayStudySeconds = 0;
         mergedStudyTime.lastStudyDateKey = todayKey;
       }
+      const parsedProfile = parsed.profile || {};
+      const normalizedFaculty = parsedProfile.faculty === 'Công nghệ thông tin'
+        ? 'Khoa Công nghệ thông tin'
+        : (parsedProfile.faculty || base.profile.faculty);
       return {
-        profile: { ...base.profile, ...(parsed.profile || {}), faculty: 'Công nghệ thông tin', className: 'DH11TT03A' },
+        profile: {
+          ...base.profile,
+          ...parsedProfile,
+          faculty: normalizedFaculty,
+          className: parsedProfile.className || base.profile.className
+        },
         settings: { ...base.settings, ...(parsed.settings || {}), shuffleQuestions: true, shuffleOptions: true },
         progressMap: parsed.progressMap || {},
         sessions: Array.isArray(parsed.sessions) ? parsed.sessions : [],
@@ -753,6 +776,9 @@
     const isCorrect = selectedOriginalIndex !== null && selectedOriginalIndex === question.correctIndex;
     if (selectedOriginalIndex !== null) {
       sound.playSfx(isCorrect ? 'correct' : 'wrong');
+      if (store.settings.hapticFeedback && navigator.vibrate) {
+        try { navigator.vibrate(isCorrect ? 22 : [30, 30, 30]); } catch {}
+      }
     }
 
     // 1. Redemption Phase (PRACTICE & TOPIC_PRACTICE)
@@ -1150,13 +1176,17 @@
             </div>
 
             <div class="field-group">
-              <label class="field-label" for="ob-faculty">Khoa</label>
-              <input id="ob-faculty" class="input-box" type="text" value="Công nghệ thông tin" readonly style="opacity:0.82;cursor:not-allowed;" />
+              <label class="field-label" for="ob-faculty">Khoa / Bộ môn *</label>
+              <select id="ob-faculty" class="input-box">
+                ${FACULTY_OPTIONS.map((fac) => `
+                  <option value="${escapeHtml(fac)}" ${fac === p.faculty ? 'selected' : ''}>${escapeHtml(fac)}</option>
+                `).join('')}
+              </select>
             </div>
 
             <div class="field-group">
               <label class="field-label" for="ob-class">Lớp</label>
-              <input id="ob-class" class="input-box" type="text" value="DH11TT03A" readonly style="opacity:0.82;cursor:not-allowed;" />
+              <input id="ob-class" class="input-box" type="text" placeholder="VD: DH11TT03A" value="${escapeHtml(p.className)}" />
             </div>
 
             <button type="submit" class="btn btn-crimson" style="width:100%;height:52px;font-size:15px;">
@@ -1867,12 +1897,16 @@
             <input id="set-name" class="input-box" type="text" value="${escapeHtml(p.fullName)}" placeholder="VD: Nguyễn Văn A" />
           </div>
           <div class="field-group">
-            <label class="field-label" for="set-faculty">Khoa</label>
-            <input id="set-faculty" class="input-box" type="text" value="Công nghệ thông tin" readonly style="opacity:0.8;cursor:not-allowed;" />
+            <label class="field-label" for="set-faculty">Khoa / Bộ môn *</label>
+            <select id="set-faculty" class="input-box">
+              ${FACULTY_OPTIONS.map((fac) => `
+                <option value="${escapeHtml(fac)}" ${fac === p.faculty ? 'selected' : ''}>${escapeHtml(fac)}</option>
+              `).join('')}
+            </select>
           </div>
           <div class="field-group">
             <label class="field-label" for="set-class">Lớp</label>
-            <input id="set-class" class="input-box" type="text" value="DH11TT03A" readonly style="opacity:0.8;cursor:not-allowed;" />
+            <input id="set-class" class="input-box" type="text" placeholder="VD: DH11TT03A" value="${escapeHtml(p.className)}" />
           </div>
           <button class="btn btn-primary" id="btn-save-profile" style="width:100%;">Lưu thông tin cá nhân</button>
         </div>
@@ -1937,6 +1971,17 @@
               <span class="slider"></span>
             </label>
           </div>
+
+          <div style="border-top:1px solid rgba(185,166,219,0.28);padding-top:12px;display:flex;align-items:center;justify-content:space-between;gap:10px;">
+            <div>
+              <div style="font-weight:700;font-size:14.5px;">Rung phản hồi xúc giác</div>
+              <div style="font-size:12.5px;color:var(--on-surface-muted);">Rung nhẹ khi xác nhận đáp án đúng hoặc sai</div>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="set-haptic-switch" ${s.hapticFeedback ? 'checked' : ''} />
+              <span class="slider"></span>
+            </label>
+          </div>
         </div>
 
         <!-- Theme -->
@@ -1967,11 +2012,18 @@
         </div>
 
         <!-- Footer -->
-        <div class="card" style="text-align:center;background:var(--surface-variant);display:flex;flex-direction:column;gap:4px;">
+        <div class="card" style="text-align:center;background:var(--surface-variant);display:flex;flex-direction:column;gap:6px;align-items:center;">
           <div style="font-weight:800;font-size:13.5px;color:var(--primary);">Phiên bản ứng dụng: 2.5.1</div>
-          <div style="font-size:12.5px;font-weight:600;">Ứng dụng được phát triển bởi longpn</div>
+          <div style="font-size:12.5px;font-weight:600;">Ứng dụng nội bộ được phát triển bởi:</div>
+          <div style="display:flex;align-items:center;justify-content:center;gap:6px;font-size:12.5px;color:var(--on-surface-muted);">
+            <span>Phiên bản Android:</span>
+            <a href="https://www.facebook.com/longstars2k7" target="_blank" rel="noopener noreferrer" style="padding:2px 8px;border-radius:8px;background:rgba(46,20,112,0.12);color:var(--primary);font-weight:700;text-decoration:none;">@longpn</a>
+          </div>
+          <div style="display:flex;align-items:center;justify-content:center;gap:6px;font-size:12.5px;color:var(--on-surface-muted);">
+            <span>Phiên bản iOS:</span>
+            <a href="https://www.facebook.com/vudatz" target="_blank" rel="noopener noreferrer" style="padding:2px 8px;border-radius:8px;background:rgba(46,20,112,0.12);color:var(--primary);font-weight:700;text-decoration:none;">@vudatz</a>
+          </div>
           <div style="font-size:12px;color:var(--on-surface-muted);">Khoa Công nghệ thông tin - Trường Đại học Hạ Long</div>
-          <div style="font-size:12px;font-weight:700;color:var(--on-surface-muted);">Liên hệ: longstars2k7</div>
         </div>
       </div>
     `;
@@ -2327,9 +2379,11 @@
         if (errEl) errEl.style.display = 'block';
         return;
       }
+      const facultyVal = (document.getElementById('ob-faculty')?.value || 'Khoa Công nghệ thông tin').trim();
+      const classVal = (document.getElementById('ob-class')?.value || '').trim() || 'DH11TT03A';
       store.profile.fullName = val;
-      store.profile.faculty = 'Công nghệ thông tin';
-      store.profile.className = 'DH11TT03A';
+      store.profile.faculty = facultyVal;
+      store.profile.className = classVal;
       store.profile.isOnboarded = true;
       saveStore();
       render();
@@ -2571,7 +2625,11 @@
         showToast('Vui lòng nhập họ và tên');
         return;
       }
+      const facultyVal = (document.getElementById('set-faculty')?.value || 'Khoa Công nghệ thông tin').trim();
+      const classVal = (document.getElementById('set-class')?.value || '').trim() || 'DH11TT03A';
       store.profile.fullName = name;
+      store.profile.faculty = facultyVal;
+      store.profile.className = classVal;
       saveStore();
       render();
       showToast('Đã lưu thông tin cá nhân');
@@ -2597,6 +2655,10 @@
       store.settings.soundEnabled = e.target.checked;
       saveStore();
       sound.updateBgm();
+    });
+    document.getElementById('set-haptic-switch')?.addEventListener('change', (e) => {
+      store.settings.hapticFeedback = e.target.checked;
+      saveStore();
     });
     document.querySelectorAll('.set-theme-chip').forEach((btn) => {
       btn.addEventListener('click', () => {
