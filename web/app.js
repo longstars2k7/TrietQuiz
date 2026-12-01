@@ -1685,7 +1685,7 @@
               <div class="mode-icon-box" style="width:38px;height:38px;background:var(--primary-container);color:var(--primary);">${svgIcon('flag', 20)}</div>
               <div>
                 <div class="h-title" style="font-size:17px;">Mục tiêu học tập</div>
-                <div style="font-size:12px;color:var(--on-surface-muted);">Theo dõi thời gian &amp; nhắc nhở lịch học</div>
+                <div style="font-size:12px;color:var(--on-surface-muted);">Tính khi làm bài ôn luyện &amp; học Ngân hàng 300 câu</div>
               </div>
             </div>
             <span class="pill" id="goal-status-badge" style="background:${goalDone ? 'rgba(0,196,125,0.15)' : 'var(--primary-container)'};color:${goalDone ? 'var(--emerald-dark)' : 'var(--primary)'};">
@@ -2952,8 +2952,32 @@
   }, 1150);
 
   let unsavedTicks = 0;
+  let reminderTicks = 0;
+  function isActivelyStudying() {
+    if (!ui.splashDone || !store.profile.isOnboarded || document.hidden) return false;
+    if (ui.route === 'bank') return true;
+    if (
+      ui.route === 'arena' &&
+      ui.arena &&
+      !ui.arena.isFinished &&
+      !ui.arena.isEmptySet &&
+      !ui.arena.examLeaveWarningMessage
+    ) {
+      return true;
+    }
+    return false;
+  }
+
   setInterval(() => {
     if (!ui.splashDone || !store.profile.isOnboarded || document.hidden) return;
+    reminderTicks += 1;
+    if (reminderTicks >= 5) {
+      reminderTicks = 0;
+      checkScheduledReminderTick();
+    }
+
+    if (!isActivelyStudying()) return;
+
     const todayKey = currentLocalDateKey();
     if (store.studyTime.lastStudyDateKey !== todayKey) {
       store.studyTime.todayStudySeconds = 0;
@@ -2965,7 +2989,6 @@
     if (unsavedTicks >= 5) {
       unsavedTicks = 0;
       saveStore();
-      checkScheduledReminderTick();
     }
 
     if (ui.route === 'stats') {
