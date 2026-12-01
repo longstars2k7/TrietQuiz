@@ -3,12 +3,14 @@ declare(strict_types=1);
 
 /**
  * Cấu hình Server PHP lưu tiến trình học tập Triết Quiz v2.5.1
- * Mặc định sử dụng SQLite (không cần cấu hình MySQL, chạy ngay trên mọi host PHP 7.4+/8.x).
- * Nếu muốn dùng MySQL/MariaDB, đổi DB_DRIVER thành 'mysql' và điền thông tin bên dưới.
+ * Triển khai tại: https://atusss.id.vn/triet2/
  */
 
 define('DB_DRIVER', getenv('TRIETQUIZ_DB_DRIVER') ?: 'sqlite'); // 'sqlite' hoặc 'mysql'
 define('SQLITE_PATH', __DIR__ . '/storage/trietquiz.sqlite');
+
+// Mật khẩu đăng nhập trang quản trị admin.php
+define('ADMIN_PASSWORD', getenv('TRIETQUIZ_ADMIN_PASSWORD') ?: 'vudatz');
 
 // Cấu hình MySQL (chỉ dùng khi DB_DRIVER === 'mysql')
 define('MYSQL_HOST', getenv('TRIETQUIZ_MYSQL_HOST') ?: '127.0.0.1');

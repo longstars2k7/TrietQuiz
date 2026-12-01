@@ -100,6 +100,7 @@
   const APP_RELEASE_URL = 'https://github.com/vudatz/UHLApp/releases/tag/trietquiz-v2.5.1';
   const APK_DOWNLOAD_URL = 'https://github.com/vudatz/UHLApp/releases/download/trietquiz-v2.5.1/com.aistudio.trietquiz.vkmpqr-6.apk';
   const IPA_DOWNLOAD_URL = 'https://github.com/vudatz/UHLApp/releases/download/trietquiz-v2.5.1/TrietQuiz-v2.5.1-unsigned.ipa';
+  const PHP_SYNC_API_URL = 'https://atusss.id.vn/triet2/api.php';
 
   // =========================================================================
   // STATE & PERSISTENCE
@@ -591,32 +592,27 @@
       store.gamification.lastPracticeEpochDay = todayEpochDay;
     }
     saveStore();
-    if (store.syncConfig.autoSync && store.syncConfig.serverUrl && store.syncConfig.syncCode) {
-      syncProgressToServer(true);
-    }
+    syncProgressToServer();
   }
 
   // =========================================================================
-  // PHP SERVER PROGRESS SYNC
+  // AUTOMATIC PHP SERVER PROGRESS SYNC (https://atusss.id.vn/triet2/api.php)
   // =========================================================================
-  function buildPhpEndpoint(baseUrl, query) {
-    const clean = (baseUrl || '').trim().replace(/\/+$/, '');
-    if (!clean) return '';
-    const sep = clean.includes('?') ? '&' : '?';
-    return `${clean}${sep}${query}`;
+  function ensureSyncCode() {
+    if (store.syncConfig.syncCode && /^[a-zA-Z0-9_-]{3,64}$/.test(store.syncConfig.syncCode)) {
+      return store.syncConfig.syncCode;
+    }
+    const rand = Math.random().toString(36).slice(2, 10);
+    const cls = (store.profile.className || 'UHL').replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 16) || 'UHL';
+    const code = `${cls}_${rand}_${Date.now().toString(36)}`;
+    store.syncConfig.syncCode = code.slice(0, 64);
+    saveStore();
+    return store.syncConfig.syncCode;
   }
 
-  async function syncProgressToServer(silent = false) {
-    const serverUrl = (store.syncConfig.serverUrl || '').trim();
-    const syncCode = (store.syncConfig.syncCode || '').trim();
-    if (!serverUrl || !/^[a-zA-Z0-9_-]{3,64}$/.test(syncCode)) {
-      if (!silent) showToast('Nhập URL Server PHP và Mã đồng bộ hợp lệ (3–64 ký tự chữ/số/_/-).');
-      return;
-    }
-    ui.syncBusy = true;
-    ui.syncStatusText = 'Đang lưu tiến trình lên Server PHP...';
-    if (!silent) render();
-
+  async function syncProgressToServer() {
+    if (!store.profile.isOnboarded) return;
+    const syncCode = ensureSyncCode();
     try {
       const payload = {
         profile: { ...store.profile, avatarDataUrl: '' },
@@ -627,66 +623,19 @@
         studyGoal: store.studyGoal,
         studyTime: store.studyTime
       };
-      const res = await fetch(buildPhpEndpoint(serverUrl, 'action=save'), {
+      const res = await fetch(`${PHP_SYNC_API_URL}?action=save`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ sync_code: syncCode, payload })
+        body: JSON.stringify({ sync_code: syncCode, payload }),
+        keepalive: true
       });
       const data = await res.json();
-      if (!res.ok || !data.ok) {
-        throw new Error(data.error || `HTTP ${res.status}`);
+      if (res.ok && data && data.ok) {
+        store.syncConfig.lastSyncAt = data.updated_at || Date.now();
+        saveStore();
       }
-      store.syncConfig.lastSyncAt = data.updated_at || Date.now();
-      saveStore();
-      ui.syncStatusText = `Đã đồng bộ lên Server lúc ${new Date(store.syncConfig.lastSyncAt).toLocaleString('vi-VN')}`;
-      if (!silent) showToast('Đã lưu tiến trình lên Server PHP!');
-    } catch (err) {
-      ui.syncStatusText = `Lỗi đồng bộ: ${err.message || 'Không kết nối được Server PHP'}`;
-      if (!silent) showToast(ui.syncStatusText);
-    } finally {
-      ui.syncBusy = false;
-      if (!silent) render();
-    }
-  }
-
-  async function loadProgressFromServer() {
-    const serverUrl = (store.syncConfig.serverUrl || '').trim();
-    const syncCode = (store.syncConfig.syncCode || '').trim();
-    if (!serverUrl || !/^[a-zA-Z0-9_-]{3,64}$/.test(syncCode)) {
-      showToast('Nhập URL Server PHP và Mã đồng bộ hợp lệ (3–64 ký tự chữ/số/_/-).');
-      return;
-    }
-    ui.syncBusy = true;
-    ui.syncStatusText = 'Đang tải tiến trình từ Server PHP...';
-    render();
-
-    try {
-      const url = buildPhpEndpoint(serverUrl, `action=load&sync_code=${encodeURIComponent(syncCode)}`);
-      const res = await fetch(url);
-      const data = await res.json();
-      if (!res.ok || !data.ok || !data.payload) {
-        throw new Error(data.error || `HTTP ${res.status}`);
-      }
-      const p = data.payload;
-      if (p.profile) {
-        store.profile = { ...store.profile, ...p.profile, avatarDataUrl: store.profile.avatarDataUrl || '' };
-      }
-      if (p.settings) store.settings = { ...store.settings, ...p.settings, shuffleQuestions: true, shuffleOptions: true };
-      if (p.progressMap) store.progressMap = p.progressMap;
-      if (Array.isArray(p.sessions)) store.sessions = p.sessions;
-      if (p.gamification) store.gamification = { ...store.gamification, ...p.gamification };
-      if (p.studyGoal) store.studyGoal = { ...store.studyGoal, ...p.studyGoal };
-      if (p.studyTime) store.studyTime = { ...store.studyTime, ...p.studyTime };
-      store.syncConfig.lastSyncAt = data.updated_at || Date.now();
-      saveStore();
-      ui.syncStatusText = `Đã khôi phục tiến trình (cập nhật ${new Date(store.syncConfig.lastSyncAt).toLocaleString('vi-VN')})`;
-      showToast('Đã tải tiến trình từ Server PHP thành công!');
-    } catch (err) {
-      ui.syncStatusText = `Lỗi tải dữ liệu: ${err.message || 'Không kết nối được Server PHP'}`;
-      showToast(ui.syncStatusText);
-    } finally {
-      ui.syncBusy = false;
-      render();
+    } catch {
+      // Silent background sync
     }
   }
 
@@ -2107,48 +2056,6 @@
           </div>
         </div>
 
-        <!-- PHP Server Progress Sync -->
-        <div class="card" style="display:flex;flex-direction:column;gap:12px;">
-          <div>
-            <div class="h-title" style="font-size:17px;color:var(--primary);">Đồng bộ tiến trình (Server PHP)</div>
-            <div style="font-size:12.5px;color:var(--on-surface-muted);margin-top:2px;">
-              Lưu trữ &amp; khôi phục XP, câu đã thuộc, lịch sử thi và mục tiêu học tập qua API PHP (<span class="mono">server-php/api.php</span>).
-            </div>
-          </div>
-
-          <div class="field-group">
-            <label class="field-label" for="sync-server-url">URL Server PHP</label>
-            <input id="sync-server-url" class="input-box" type="url" placeholder="VD: https://domain-cua-ban.com/server-php/api.php" value="${escapeHtml(store.syncConfig.serverUrl)}" />
-          </div>
-
-          <div class="field-group">
-            <label class="field-label" for="sync-code-input">Mã đồng bộ (3–64 ký tự chữ, số, _ hoặc -)</label>
-            <input id="sync-code-input" class="input-box" type="text" placeholder="VD: DH11TT03A-longpn" value="${escapeHtml(store.syncConfig.syncCode)}" />
-          </div>
-
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
-            <div>
-              <div style="font-weight:700;font-size:14px;">Tự động đồng bộ</div>
-              <div style="font-size:12px;color:var(--on-surface-muted);">Tự động gửi tiến trình lên Server sau mỗi lượt làm bài</div>
-            </div>
-            <label class="switch">
-              <input type="checkbox" id="sync-auto-switch" ${store.syncConfig.autoSync ? 'checked' : ''} />
-              <span class="slider"></span>
-            </label>
-          </div>
-
-          <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px;">
-            <button class="btn btn-primary" id="btn-sync-save" ${ui.syncBusy ? 'disabled' : ''}>Lưu lên Server</button>
-            <button class="btn btn-outline" id="btn-sync-load" ${ui.syncBusy ? 'disabled' : ''}>Tải từ Server</button>
-          </div>
-
-          ${ui.syncStatusText || store.syncConfig.lastSyncAt ? `
-            <div style="font-size:12px;color:var(--primary);font-weight:600;">
-              ${escapeHtml(ui.syncStatusText || `Đồng bộ gần nhất: ${new Date(store.syncConfig.lastSyncAt).toLocaleString('vi-VN')}`)}
-            </div>
-          ` : ''}
-        </div>
-
         <!-- Download APK / IPA & Installation Guide -->
         <div class="card" style="display:flex;flex-direction:column;gap:12px;" id="mobile-download-card">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
@@ -2218,6 +2125,9 @@
           <button class="btn btn-danger-outline" id="btn-reset-progress" style="width:100%;">
             Đặt lại toàn bộ tiến độ ôn tập
           </button>
+          <a href="https://m.me/vudatz" target="_blank" rel="noopener noreferrer" class="btn btn-outline" id="btn-feedback-bug" style="width:100%;text-decoration:none;">
+            Góp ý &amp; Báo lỗi
+          </a>
         </div>
 
         <!-- Footer -->
@@ -2595,6 +2505,7 @@
       store.profile.className = classVal;
       store.profile.isOnboarded = true;
       saveStore();
+      syncProgressToServer();
       render();
     });
   }
@@ -2840,6 +2751,7 @@
       store.profile.faculty = facultyVal;
       store.profile.className = classVal;
       saveStore();
+      syncProgressToServer();
       render();
       showToast('Đã lưu thông tin cá nhân');
     });
@@ -2876,21 +2788,6 @@
         render();
       });
     });
-
-    document.getElementById('sync-server-url')?.addEventListener('input', (e) => {
-      store.syncConfig.serverUrl = e.target.value;
-      saveStore();
-    });
-    document.getElementById('sync-code-input')?.addEventListener('input', (e) => {
-      store.syncConfig.syncCode = e.target.value;
-      saveStore();
-    });
-    document.getElementById('sync-auto-switch')?.addEventListener('change', (e) => {
-      store.syncConfig.autoSync = e.target.checked;
-      saveStore();
-    });
-    document.getElementById('btn-sync-save')?.addEventListener('click', () => syncProgressToServer(false));
-    document.getElementById('btn-sync-load')?.addEventListener('click', () => loadProgressFromServer());
 
     document.querySelectorAll('.install-guide-tab').forEach((btn) => {
       btn.addEventListener('click', () => {
